@@ -37,16 +37,16 @@
 
   <br/><br/>
 
-  <!-- 07. SPOTIFY : DERNIÈRE ÉCOUTE (Grand format noir poudré, après Stack) -->
+  <!-- 07. SPOTIFY : DERNIÈRE ÉCOUTE (Format compact noir poudré) -->
   <p>
     <sub><code>// 07. DERNIÈRE ÉCOUTE — SPOTIFY</code></sub>
   </p>
   <p>
     <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31ptwpvc6oszh5qlbbwx6qcjag2i&redirect=true">
       <img
-        src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ptwpvc6oszh5qlbbwx6qcjag2i&cover_image=true&theme=default&show_offline=true&background_color=0d0d0f&interchange=true&profanity=true&hide_remaster=true&bar_color=e4e4e7&bar_color_cover=false"
+        src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ptwpvc6oszh5qlbbwx6qcjag2i&cover_image=true&theme=compact&show_offline=true&background_color=0d0d0f&interchange=true&profanity=true&hide_remaster=true&bar_color=e4e4e7&bar_color_cover=false"
         alt="Dernière écoute Spotify"
-        width="560"
+        width="350"
       />
     </a>
   </p>

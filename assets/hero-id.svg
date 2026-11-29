@@ -13,8 +13,9 @@
       <rect x="0" y="0" width="2" height="2" fill="#FFFFFF" fill-opacity="0.035"/>
       <rect x="3" y="3" width="2" height="2" fill="#FFFFFF" fill-opacity="0.02"/>
     </pattern>
-    <pattern id="heroScan" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.04"/>
+    <pattern id="heroScan" x="0" y="0" width="4" height="3" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.70"/>
+      <rect y="1" width="4" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
     </pattern>
     <linearGradient id="shimmerSweep" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
@@ -22,10 +23,10 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <filter id="grain40" x="-10%" y="-10%" width="120%" height="120%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="7" stitchTiles="stitch"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7" stitchTiles="stitch"/>
       <feColorMatrix type="saturate" values="0"/>
       <feComponentTransfer>
-        <feFuncA type="linear" slope="0.40"/>
+        <feFuncA type="linear" slope="0.93"/>
       </feComponentTransfer>
     </filter>
     <clipPath id="heroClip"><rect x="2" y="2" width="856" height="256" rx="16"/></clipPath>
@@ -39,7 +40,7 @@
     .sine-secondary { animation: sineSlide2 3.3s linear infinite; }
     .mist-drift { animation: mistDrift 7s ease-in-out infinite alternate; }
     .shimmer-move { animation: shimmerMove 6s ease-in-out infinite; }
-    .grain-18fps { animation: grainJitter 0.5s steps(9, end) infinite; mix-blend-mode: soft-light; }
+    .grain-18fps { animation: grainJitter 0.3s steps(9, end) infinite; mix-blend-mode: soft-light; }
     .scan-drift { animation: scanDrift 3.4s linear infinite; }
 
     @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }

@@ -12,8 +12,9 @@
       <rect x="0" y="0" width="2" height="2" fill="#FFFFFF" fill-opacity="0.035"/>
       <rect x="3" y="3" width="2" height="2" fill="#FFFFFF" fill-opacity="0.02"/>
     </pattern>
-    <pattern id="bentoScan" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.04"/>
+    <pattern id="bentoScan" x="0" y="0" width="4" height="3" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.70"/>
+      <rect y="1" width="4" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
     </pattern>
     <linearGradient id="shimmerCard" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
@@ -21,10 +22,10 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <filter id="grain40B" x="-10%" y="-10%" width="120%" height="120%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="11" stitchTiles="stitch"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="11" stitchTiles="stitch"/>
       <feColorMatrix type="saturate" values="0"/>
       <feComponentTransfer>
-        <feFuncA type="linear" slope="0.40"/>
+        <feFuncA type="linear" slope="0.93"/>
       </feComponentTransfer>
     </filter>
     <clipPath id="clipLeft"><rect x="6" y="6" width="504" height="438" rx="14"/></clipPath>
@@ -41,7 +42,7 @@
     .mist-move-2 { animation: mistMove2 5.5s ease-in-out infinite alternate; }
     .bar-breathe { animation: barBreathe 2.4s ease-in-out infinite; }
     .shimmer-sweep { animation: shimmerSweep 7s ease-in-out infinite; }
-    .grain-18fps { animation: grainJitter 0.5s steps(9, end) infinite; mix-blend-mode: soft-light; }
+    .grain-18fps { animation: grainJitter 0.3s steps(9, end) infinite; mix-blend-mode: soft-light; }
     .scan-drift { animation: scanDrift 3.4s linear infinite; }
 
     @keyframes pulseStatus { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
