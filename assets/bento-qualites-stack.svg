@@ -164,29 +164,29 @@
       <rect x="6" y="6" width="418" height="206" rx="14" fill="url(#qPixel)"/>
 
       <text x="28" y="36" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#A1A1AA" letter-spacing="1.4">
-        // 05. QUALITÉS
+        // 05. ATOUTS
       </text>
       <circle cx="398" cy="32" r="2.8" fill="#FAFAFA" class="pulse-q"/>
 
-      <!-- Row 1: Réflexion + Curieuse -->
-      <rect x="28" y="52" width="176" height="32" rx="7" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
-      <text x="116" y="72" text-anchor="middle" font-family="'Consolas', monospace" font-size="12.5" font-weight="600" fill="#FAFAFA">Réflexion</text>
+      <!-- Row 1: Détermination + Curiosité -->
+      <rect x="28" y="52" width="186" height="32" rx="7" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="121" y="72" text-anchor="middle" font-family="'Consolas', monospace" font-size="12.5" font-weight="600" fill="#FAFAFA">Détermination</text>
 
-      <rect x="214" y="52" width="188" height="32" rx="7" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
-      <text x="308" y="72" text-anchor="middle" font-family="'Consolas', monospace" font-size="12.5" font-weight="600" fill="#FAFAFA">Curieuse</text>
+      <rect x="224" y="52" width="178" height="32" rx="7" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="313" y="72" text-anchor="middle" font-family="'Consolas', monospace" font-size="12.5" font-weight="600" fill="#FAFAFA">Curiosité</text>
 
-      <!-- Row 2: Perfection dans le design -->
+      <!-- Row 2: Perfectionniste -->
       <rect x="28" y="92" width="374" height="32" rx="7" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
-      <text x="215" y="112" text-anchor="middle" font-family="'Consolas', monospace" font-size="12.5" font-weight="600" fill="#FAFAFA">Perfection dans le design</text>
+      <text x="215" y="112" text-anchor="middle" font-family="'Consolas', monospace" font-size="12.5" font-weight="600" fill="#FAFAFA">Perfectionniste</text>
 
-      <!-- Mindset Quote -->
+      <!-- Mindset Quote (Choice 3) -->
       <rect x="28" y="136" width="374" height="58" rx="10" fill="#131316" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
       <rect x="28" y="136" width="3.5" height="58" rx="1.75" fill="#FAFAFA"/>
-      <text x="44" y="162" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#FAFAFA">
-        "Je n'abandonne jamais face à un problème."
+      <text x="44" y="162" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">
+        "Code propre, design carré : zéro compromis."
       </text>
       <text x="44" y="182" font-family="'Consolas', monospace" font-size="10.5" fill="#8E8E93">
-        mindset // persévérance &amp; rigueur
+        mindset // rigueur &amp; sens du détail
       </text>
 
       <rect x="0" y="-4" width="430" height="225" fill="url(#qScan)" class="scan-drift" pointer-events="none"/>

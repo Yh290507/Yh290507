@@ -3,27 +3,10 @@
   <!-- 00. HERO ID CARD (Noir Poudré) -->
   <img src="./assets/hero-id.svg" alt="Yh290507 Retro ID Card" width="100%" />
 
-  <!-- Liens compacts et discrets sous le Hero -->
-  <p>
-    <sub>
-      <a href="https://github.com/Yh290507">
-        <img src="https://img.shields.io/badge/GITHUB-101012?style=flat-square&logo=github&logoColor=FAFAFA" alt="GitHub" height="22" />
-      </a>
-      &nbsp;
-      <a href="https://github.com/Yh290507/portfolio">
-        <img src="https://img.shields.io/badge/PORTFOLIO-18181B?style=flat-square&logo=vercel&logoColor=FAFAFA" alt="Portfolio" height="22" />
-      </a>
-      &nbsp;
-      <a href="https://github.com/Yh290507/yh_biblioIIT">
-        <img src="https://img.shields.io/badge/BIBLIO_IIT-101012?style=flat-square&logo=python&logoColor=FAFAFA" alt="yh_biblioIIT" height="22" />
-      </a>
-    </sub>
-  </p>
+  <br/><br/>
 
-  <br/>
-
-  <!-- 01-03. BENTO : PROFIL + VISION FUTURE / STATUT / SETUP -->
-  <img src="./assets/bento-about-vision.svg" alt="Profil, Vision Future et Setup" width="100%" />
+  <!-- 01-03. BENTO : PROFIL + VISION FUTURE / STATUT / EN CE MOMENT -->
+  <img src="./assets/bento-about-vision.svg" alt="Profil, Vision Future et En ce moment" width="100%" />
 
   <br/>
 
@@ -32,8 +15,8 @@
 
   <br/>
 
-  <!-- 05-06. BENTO : QUALITÉS + STACK & OUTILS COMPACTS (défilement doux) -->
-  <img src="./assets/bento-qualites-stack.svg" alt="Qualités, Stack et Outils" width="100%" />
+  <!-- 05-06. BENTO : ATOUTS + STACK & OUTILS COMPACTS -->
+  <img src="./assets/bento-qualites-stack.svg" alt="Atouts, Stack et Outils" width="100%" />
 
   <br/><br/>
 
@@ -71,9 +54,29 @@
 
   <br/>
 
+  <!-- 09. DIS BONJOUR : Liens déplacés en bas de page -->
+  <p>
+    <sub><code>// 09. DIS BONJOUR</code></sub>
+  </p>
+  <p>
+    <a href="https://github.com/Yh290507">
+      <img src="https://img.shields.io/badge/GITHUB_%E2%86%97-101012?style=flat-square&logo=github&logoColor=FAFAFA" alt="GitHub" height="24" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/Yh290507/portfolio">
+      <img src="https://img.shields.io/badge/PORTFOLIO_%E2%86%97-18181B?style=flat-square&logo=vercel&logoColor=FAFAFA" alt="Portfolio" height="24" />
+    </a>
+    &nbsp;
+    <a href="mailto:yogne.sihouli@iit.ci">
+      <img src="https://img.shields.io/badge/EMAIL_%E2%86%97-101012?style=flat-square&logo=gmail&logoColor=FAFAFA" alt="Email" height="24" />
+    </a>
+  </p>
+
+  <br/>
+
   <!-- Phrase de fin sobre -->
   <p>
-    <sub><code>[ EOF // noir poudré — perfection, code &amp; design. ]</code></sub>
+    <sub><code>[ EOF // noir poudré — code propre, design carré. ]</code></sub>
   </p>
 
 </div>
