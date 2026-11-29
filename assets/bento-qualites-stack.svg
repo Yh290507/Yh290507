@@ -1,0 +1,245 @@
+<svg width="860" height="196" viewBox="0 0 860 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="qMist" cx="20%" cy="80%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="qPixel" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#FFFFFF" fill-opacity="0.035"/>
+      <rect x="3" y="3" width="2" height="2" fill="#FFFFFF" fill-opacity="0.02"/>
+    </pattern>
+    <pattern id="qScan" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.04"/>
+    </pattern>
+    <filter id="grain40Q" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="31" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.40"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="clipQ"><rect x="6" y="6" width="418" height="184" rx="14"/></clipPath>
+    <clipPath id="clipS"><rect x="436" y="6" width="418" height="184" rx="14"/></clipPath>
+    <clipPath id="marqueeClipCompact"><rect x="454" y="48" width="382" height="126" rx="8"/></clipPath>
+    <linearGradient id="fadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D0D0F" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0D0D0F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D0D0F" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0D0D0F" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Compact Stack Icons: 8 * 58px = 464px -->
+    <g id="stackCompact">
+      <!-- 1. Python -->
+      <g transform="translate(0,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#FAFAFA">PY</text>
+      </g>
+      <!-- 2. React -->
+      <g transform="translate(58,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <circle cx="23" cy="20" r="2.2" fill="#FAFAFA"/>
+        <ellipse cx="23" cy="20" rx="11" ry="4.5" stroke="#E4E4E7" stroke-width="1.1" fill="none"/>
+        <ellipse cx="23" cy="20" rx="11" ry="4.5" stroke="#E4E4E7" stroke-width="1.1" fill="none" transform="rotate(60 23 20)"/>
+        <ellipse cx="23" cy="20" rx="11" ry="4.5" stroke="#E4E4E7" stroke-width="1.1" fill="none" transform="rotate(120 23 20)"/>
+      </g>
+      <!-- 3. Next.js -->
+      <g transform="translate(116,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <circle cx="23" cy="20" r="10" stroke="#FAFAFA" stroke-width="1.1" fill="#0B0B0D"/>
+        <path d="M19 25 V15 L28 26" stroke="#E4E4E7" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="27" y1="15" x2="27" y2="21" stroke="#FAFAFA" stroke-width="1.2" stroke-linecap="round"/>
+      </g>
+      <!-- 4. C# -->
+      <g transform="translate(174,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12.5" font-weight="700" fill="#FAFAFA">C#</text>
+      </g>
+      <!-- 5. Django -->
+      <g transform="translate(232,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#E4E4E7">dj</text>
+      </g>
+      <!-- 6. HTML -->
+      <g transform="translate(290,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M15 10 H31 L29.5 28 L23 30 L16.5 28 Z" stroke="#E4E4E7" stroke-width="1.1" fill="none"/>
+        <text x="23" y="23" text-anchor="middle" font-family="'Consolas', monospace" font-size="9" font-weight="700" fill="#FAFAFA">H5</text>
+      </g>
+      <!-- 7. CSS -->
+      <g transform="translate(348,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M15 10 H31 L29.5 28 L23 30 L16.5 28 Z" stroke="#A1A1AA" stroke-width="1.1" fill="none"/>
+        <text x="23" y="23" text-anchor="middle" font-family="'Consolas', monospace" font-size="9" font-weight="700" fill="#FAFAFA">C3</text>
+      </g>
+      <!-- 8. JS -->
+      <g transform="translate(406,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#FAFAFA">JS</text>
+      </g>
+    </g>
+
+    <!-- Compact Tools Icons: 4 tools * 2 = 8 * 58px = 464px -->
+    <g id="toolsCompact">
+      <!-- VS Code -->
+      <g transform="translate(0,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M15 15 L27 26 L31 24 V14 L27 12 L15 23" stroke="#E4E4E7" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+        <path d="M27 12 V26" stroke="#FAFAFA" stroke-width="1.2"/>
+      </g>
+      <!-- Git -->
+      <g transform="translate(58,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <circle cx="19" cy="14" r="2.5" stroke="#FAFAFA" stroke-width="1.2"/>
+        <circle cx="19" cy="26" r="2.5" stroke="#A1A1AA" stroke-width="1.2"/>
+        <circle cx="28" cy="18" r="2.5" stroke="#E4E4E7" stroke-width="1.2"/>
+        <line x1="19" y1="16.5" x2="19" y2="23.5" stroke="#A1A1AA" stroke-width="1.2"/>
+        <path d="M19 23.5 C19 20.5 28 21 28 20.5" stroke="#FAFAFA" stroke-width="1.2" fill="none"/>
+      </g>
+      <!-- GitHub -->
+      <g transform="translate(116,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <circle cx="23" cy="20" r="9.5" stroke="#E4E4E7" stroke-width="1.1"/>
+        <path d="M19.5 28 V24.5 C17.5 24.8 17 23.5 16.5 23 M26.5 28 V24.5 C26.5 23.5 26 23 25.5 22.5 C28 22.2 29.5 21 29.5 18.2 C29.5 17.2 29 16.4 28.5 15.8 C28.8 15.1 28.8 14 28.3 13.2 C28.3 13.2 27.5 13 25.8 14.1 C24.5 13.8 23.1 13.8 21.8 14.1 C20.1 13 19.3 13.2 19.3 13.2 C18.8 14 18.8 15.1 19.1 15.8 C18.5 16.4 18.1 17.2 18.1 18.2 C18.1 21 19.6 22.2 22.1 22.5" stroke="#FAFAFA" stroke-width="1" stroke-linecap="round" fill="none"/>
+      </g>
+      <!-- Antigravity -->
+      <g transform="translate(174,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M23 11 L25.5 17.5 L32 20 L25.5 22.5 L23 29 L20.5 22.5 L14 20 L20.5 17.5 Z" stroke="#FAFAFA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.1"/>
+        <ellipse cx="23" cy="20" rx="11" ry="4" stroke="#A1A1AA" stroke-width="0.9" fill="none" transform="rotate(-25 23 20)"/>
+      </g>
+      <!-- Repeat 4 -->
+      <g transform="translate(232,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M15 15 L27 26 L31 24 V14 L27 12 L15 23" stroke="#E4E4E7" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+        <path d="M27 12 V26" stroke="#FAFAFA" stroke-width="1.2"/>
+      </g>
+      <g transform="translate(290,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <circle cx="19" cy="14" r="2.5" stroke="#FAFAFA" stroke-width="1.2"/>
+        <circle cx="19" cy="26" r="2.5" stroke="#A1A1AA" stroke-width="1.2"/>
+        <circle cx="28" cy="18" r="2.5" stroke="#E4E4E7" stroke-width="1.2"/>
+        <line x1="19" y1="16.5" x2="19" y2="23.5" stroke="#A1A1AA" stroke-width="1.2"/>
+        <path d="M19 23.5 C19 20.5 28 21 28 20.5" stroke="#FAFAFA" stroke-width="1.2" fill="none"/>
+      </g>
+      <g transform="translate(348,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <circle cx="23" cy="20" r="9.5" stroke="#E4E4E7" stroke-width="1.1"/>
+        <path d="M19.5 28 V24.5 C17.5 24.8 17 23.5 16.5 23 M26.5 28 V24.5 C26.5 23.5 26 23 25.5 22.5 C28 22.2 29.5 21 29.5 18.2 C29.5 17.2 29 16.4 28.5 15.8 C28.8 15.1 28.8 14 28.3 13.2 C28.3 13.2 27.5 13 25.8 14.1 C24.5 13.8 23.1 13.8 21.8 14.1 C20.1 13 19.3 13.2 19.3 13.2 C18.8 14 18.8 15.1 19.1 15.8 C18.5 16.4 18.1 17.2 18.1 18.2 C18.1 21 19.6 22.2 22.1 22.5" stroke="#FAFAFA" stroke-width="1" stroke-linecap="round" fill="none"/>
+      </g>
+      <g transform="translate(406,0)">
+        <rect width="46" height="40" rx="8" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+        <path d="M23 11 L25.5 17.5 L32 20 L25.5 22.5 L23 29 L20.5 22.5 L14 20 L20.5 17.5 Z" stroke="#FAFAFA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.1"/>
+        <ellipse cx="23" cy="20" rx="11" ry="4" stroke="#A1A1AA" stroke-width="0.9" fill="none" transform="rotate(-25 23 20)"/>
+      </g>
+    </g>
+  </defs>
+
+  <style>
+    /* Slower, smoother scroll (26s instead of 10.5s) */
+    .marquee-rtl { animation: scrollRTL 26s linear infinite; }
+    .marquee-ltr { animation: scrollLTR 26s linear infinite; }
+    .mist-drift { animation: mistDrift 6.5s ease-in-out infinite alternate; }
+    .pulse-q { animation: pulseQ 1.5s ease-in-out infinite; }
+    .grain-18fps { animation: grainJitter 0.5s steps(9, end) infinite; mix-blend-mode: soft-light; }
+    .scan-drift { animation: scanDrift 3.4s linear infinite; }
+
+    @keyframes scrollRTL { 0% { transform: translateX(0px); } 100% { transform: translateX(-464px); } }
+    @keyframes scrollLTR { 0% { transform: translateX(-464px); } 100% { transform: translateX(0px); } }
+    @keyframes mistDrift { 0% { transform: translate(-15px, -10px); } 100% { transform: translate(15px, 10px); } }
+    @keyframes pulseQ { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    @keyframes grainJitter {
+      0% { transform: translate(0px, 0px); }
+      11% { transform: translate(-8px, 5px); }
+      22% { transform: translate(6px, -7px); }
+      33% { transform: translate(-5px, -4px); }
+      44% { transform: translate(9px, 4px); }
+      55% { transform: translate(-4px, 8px); }
+      66% { transform: translate(7px, -3px); }
+      77% { transform: translate(-9px, -6px); }
+      88% { transform: translate(4px, 7px); }
+      100% { transform: translate(0px, 0px); }
+    }
+    @keyframes scanDrift { 0% { transform: translateY(0px); } 100% { transform: translateY(4px); } }
+  </style>
+
+  <rect width="860" height="196" rx="18" fill="#08080A"/>
+
+  <!-- ================= LEFT CARD: QUALITÉS ================= -->
+  <g clip-path="url(#clipQ)">
+    <rect x="6" y="6" width="418" height="184" rx="14" fill="#0D0D0F"/>
+    <g class="mist-drift">
+      <rect x="-20" y="-20" width="460" height="220" fill="url(#qMist)"/>
+    </g>
+    <rect x="6" y="6" width="418" height="184" rx="14" fill="url(#qPixel)"/>
+
+    <text x="28" y="34" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="600" fill="#A1A1AA" letter-spacing="1.4">
+      // 05. QUALITÉS
+    </text>
+    <circle cx="398" cy="30" r="2.8" fill="#FAFAFA" class="pulse-q"/>
+
+    <!-- 3 Qualités Pills -->
+    <rect x="28" y="52" width="112" height="30" rx="7" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="84" y="71" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="600" fill="#FAFAFA">Réflexion</text>
+
+    <rect x="148" y="52" width="96" height="30" rx="7" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="196" y="71" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="600" fill="#FAFAFA">Curieuse</text>
+
+    <rect x="252" y="52" width="150" height="30" rx="7" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="327" y="71" text-anchor="middle" font-family="'Consolas', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA">Perfection design</text>
+
+    <!-- Mindset Quote -->
+    <rect x="28" y="100" width="374" height="68" rx="10" fill="#131316" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <rect x="28" y="100" width="3.5" height="68" rx="1.75" fill="#FAFAFA"/>
+    <text x="44" y="128" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#FAFAFA">
+      "Je n'abandonne jamais face à un problème."
+    </text>
+    <text x="44" y="150" font-family="'Consolas', monospace" font-size="10.5" fill="#8E8E93">
+      mindset // persévérance &amp; sens du détail
+    </text>
+
+    <rect x="0" y="-4" width="430" height="205" fill="url(#qScan)" class="scan-drift" pointer-events="none"/>
+    <rect x="-14" y="-14" width="450" height="225" filter="url(#grain40Q)" class="grain-18fps" pointer-events="none"/>
+  </g>
+  <rect x="6" y="6" width="418" height="184" rx="14" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3"/>
+
+  <!-- ================= RIGHT CARD: STACK & OUTILS (COMPACT & SLOW) ================= -->
+  <g clip-path="url(#clipS)">
+    <rect x="436" y="6" width="418" height="184" rx="14" fill="#0D0D0F"/>
+    <rect x="436" y="6" width="418" height="184" rx="14" fill="url(#qPixel)"/>
+
+    <text x="458" y="34" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="600" fill="#A1A1AA" letter-spacing="1.4">
+      // 06. STACK &amp; OUTILS
+    </text>
+    <text x="832" y="34" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#71717A">
+      STACK ← · OUTILS →
+    </text>
+
+    <g clip-path="url(#marqueeClipCompact)">
+      <!-- Row 1: Stack RTL -->
+      <g transform="translate(454, 58)">
+        <g class="marquee-rtl">
+          <use href="#stackCompact" x="0" y="0"/>
+          <use href="#stackCompact" x="464" y="0"/>
+        </g>
+      </g>
+
+      <!-- Row 2: Tools LTR -->
+      <g transform="translate(454, 114)">
+        <g class="marquee-ltr">
+          <use href="#toolsCompact" x="0" y="0"/>
+          <use href="#toolsCompact" x="464" y="0"/>
+        </g>
+      </g>
+
+      <rect x="454" y="48" width="36" height="126" fill="url(#fadeL)"/>
+      <rect x="800" y="48" width="36" height="126" fill="url(#fadeR)"/>
+    </g>
+
+    <rect x="430" y="-4" width="430" height="205" fill="url(#qScan)" class="scan-drift" pointer-events="none"/>
+    <rect x="420" y="-14" width="450" height="225" filter="url(#grain40Q)" class="grain-18fps" pointer-events="none"/>
+  </g>
+  <rect x="436" y="6" width="418" height="184" rx="14" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3"/>
+</svg>

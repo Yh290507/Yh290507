@@ -1,0 +1,34 @@
+<svg width="860" height="52" viewBox="0 0 860 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beamP2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="p2Clip"><rect x="6" y="0" width="848" height="52"/></clipPath>
+  </defs>
+  <style>
+    .beam { animation: beamSlide 4.2s linear 1.1s infinite; }
+    @keyframes beamSlide { 0% { transform: translateX(-160px); } 100% { transform: translateX(860px); } }
+  </style>
+  <rect width="860" height="52" fill="#08080A"/>
+  <g clip-path="url(#p2Clip)">
+    <rect x="6" y="0" width="848" height="52" fill="#0D0D0F"/>
+    <text x="30" y="31" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5" font-weight="600" fill="#FAFAFA">
+      02. Analyse_comparative_Yh
+    </text>
+    <text x="245" y="31" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#D4D4D8">
+      Application décisionnelle d'analyse comparative
+    </text>
+    <text x="740" y="31" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" fill="#8E8E93">
+      Python
+    </text>
+    <text x="830" y="31" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="12" font-weight="600" fill="#FAFAFA">
+      Repo ↗
+    </text>
+    <line x1="30" y1="51" x2="830" y2="51" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <rect x="0" y="50" width="140" height="1.5" fill="url(#beamP2)" class="beam"/>
+  </g>
+  <line x1="6.65" y1="0" x2="6.65" y2="52" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3"/>
+  <line x1="853.35" y1="0" x2="853.35" y2="52" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3"/>
+</svg>
