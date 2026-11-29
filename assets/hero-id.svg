@@ -1,0 +1,192 @@
+<svg width="860" height="260" viewBox="0 0 860 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="frostLight1" cx="15%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.25"/>
+      <stop offset="55%" stop-color="#312E81" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="frostLight2" cx="85%" cy="75%" r="55%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#0F766E" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="frostLight3" cx="50%" cy="100%" r="50%">
+      <stop offset="0%" stop-color="#E4E4E7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="heroDots" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#FFFFFF" fill-opacity="0.04"/>
+      <rect x="3" y="3" width="2" height="2" fill="#FFFFFF" fill-opacity="0.025"/>
+    </pattern>
+    <pattern id="heroScan" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.045"/>
+    </pattern>
+    <linearGradient id="frostedSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="shimmerSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="grain40" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.40"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="heroClip">
+      <rect x="2" y="2" width="856" height="256" rx="16"/>
+    </clipPath>
+    <clipPath id="scopeClip">
+      <rect x="12" y="28" width="198" height="104" rx="6"/>
+    </clipPath>
+    <radialGradient id="frostedGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .pulse-dot { animation: pulseDot 1.2s ease-in-out infinite; }
+    .blink { animation: blinkCursor 0.65s step-end infinite; }
+    .sine-primary { animation: sineSlide1 2.2s linear infinite; }
+    .sine-secondary { animation: sineSlide2 3.1s linear infinite; }
+    .aura-drift { animation: auraDrift 7s ease-in-out infinite alternate; }
+    .shimmer-move { animation: shimmerMove 5.5s ease-in-out infinite; }
+    .grain-18fps { animation: grainJitter 0.5s steps(9, end) infinite; mix-blend-mode: soft-light; }
+    .scan-drift { animation: scanDrift 3.2s linear infinite; }
+
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    @keyframes blinkCursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes sineSlide1 { 0% { transform: translateX(0px); } 100% { transform: translateX(-100px); } }
+    @keyframes sineSlide2 { 0% { transform: translateX(-100px); } 100% { transform: translateX(0px); } }
+    @keyframes auraDrift { 0% { transform: translate(-18px, -10px) scale(1); } 100% { transform: translate(22px, 14px) scale(1.06); } }
+    @keyframes shimmerMove { 0% { transform: translateX(-450px); } 50%, 100% { transform: translateX(950px); } }
+    @keyframes grainJitter {
+      0% { transform: translate(0px, 0px); }
+      11% { transform: translate(-8px, 5px); }
+      22% { transform: translate(6px, -7px); }
+      33% { transform: translate(-5px, -4px); }
+      44% { transform: translate(9px, 4px); }
+      55% { transform: translate(-4px, 8px); }
+      66% { transform: translate(7px, -3px); }
+      77% { transform: translate(-9px, -6px); }
+      88% { transform: translate(4px, 7px); }
+      100% { transform: translate(0px, 0px); }
+    }
+    @keyframes scanDrift { 0% { transform: translateY(0px); } 100% { transform: translateY(4px); } }
+  </style>
+
+  <g clip-path="url(#heroClip)">
+    <rect x="2" y="2" width="856" height="256" rx="16" fill="#08080A"/>
+    <g class="aura-drift">
+      <rect x="-40" y="-40" width="940" height="340" fill="url(#frostLight1)"/>
+      <rect x="-40" y="-40" width="940" height="340" fill="url(#frostLight2)"/>
+      <rect x="-40" y="-40" width="940" height="340" fill="url(#frostLight3)"/>
+    </g>
+    <rect x="2" y="2" width="856" height="256" rx="16" fill="url(#frostedSheen)"/>
+    <rect x="0" y="0" width="260" height="260" fill="url(#shimmerSweep)" class="shimmer-move"/>
+    <rect x="2" y="2" width="856" height="256" rx="16" fill="url(#heroDots)"/>
+
+    <!-- Corner UI Ticks -->
+    <path d="M18 12 H28 M12 18 V28" stroke="#E4E4E7" stroke-width="1.3" stroke-opacity="0.65"/>
+    <path d="M842 12 H832 M848 18 V28" stroke="#E4E4E7" stroke-width="1.3" stroke-opacity="0.65"/>
+    <path d="M18 248 H28 M12 242 V232" stroke="#E4E4E7" stroke-width="1.3" stroke-opacity="0.65"/>
+    <path d="M842 248 H832 M848 242 V232" stroke="#E4E4E7" stroke-width="1.3" stroke-opacity="0.65"/>
+
+    <!-- Top Micro Header -->
+    <text x="38" y="34" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A1A1AA" letter-spacing="1.6">
+      DEV_ID // YH290507
+    </text>
+    <circle cx="754" cy="30" r="3.2" fill="#F4F4F5" class="pulse-dot"/>
+    <text x="764" y="34" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#E4E4E7" letter-spacing="1.4">
+      ONLINE
+    </text>
+
+    <!-- Greeting -->
+    <text x="38" y="72" font-family="'Consolas', 'Courier New', monospace" font-size="12" fill="#D4D4D8" letter-spacing="2.2">
+      HELLO, WORLD. I'M
+    </text>
+
+    <!-- 3D Retro Extruded Title -->
+    <text x="41" y="125" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="50" font-weight="800" fill="#18181B" letter-spacing="-1">
+      Yh290507
+    </text>
+    <text x="39.5" y="123.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="50" font-weight="800" fill="#71717A" letter-spacing="-1">
+      Yh290507
+    </text>
+    <text x="38" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="50" font-weight="800" fill="#F4F4F5" letter-spacing="-1">
+      Yh290507
+    </text>
+
+    <!-- Role Line -->
+    <text x="38" y="152" font-family="'Consolas', 'Courier New', monospace" font-size="12.5" fill="#E4E4E7" letter-spacing="0.8">
+      développeuse full-stack  /  ui/ux design  /  web
+    </text>
+
+    <!-- Segmented Retro Divider -->
+    <line x1="38" y1="170" x2="108" y2="170" stroke="#F4F4F5" stroke-opacity="0.65" stroke-width="1.5"/>
+    <line x1="120" y1="170" x2="190" y2="170" stroke="#A1A1AA" stroke-opacity="0.55" stroke-width="1.5"/>
+    <line x1="202" y1="170" x2="272" y2="170" stroke="#F4F4F5" stroke-opacity="0.65" stroke-width="1.5"/>
+    <line x1="284" y1="170" x2="354" y2="170" stroke="#A1A1AA" stroke-opacity="0.55" stroke-width="1.5"/>
+    <line x1="366" y1="170" x2="436" y2="170" stroke="#52525B" stroke-width="1.5"/>
+
+    <!-- Motto -->
+    <text x="38" y="196" font-family="'Consolas', 'Courier New', monospace" font-size="12" fill="#D4D4D8">
+      dans la perfection et le design
+    </text>
+    <text x="38" y="216" font-family="'Consolas', 'Courier New', monospace" font-size="12" fill="#D4D4D8">
+      transformer les idées en interfaces fonctionnelles &amp; esthétiques
+    </text>
+
+    <!-- Bottom Micro Status -->
+    <text x="38" y="242" font-family="'Consolas', 'Courier New', monospace" font-size="10" fill="#A1A1AA" letter-spacing="1.2">
+      L2 GÉNIE LOGICIEL · IIT GRAND-BASSAM
+    </text>
+    <rect x="296" y="233" width="6" height="11" fill="#F4F4F5" class="blink"/>
+
+    <!-- Right Clean Frosted Oscilloscope Module -->
+    <g transform="translate(600, 56)">
+      <rect width="222" height="156" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#E4E4E7" stroke-opacity="0.35" stroke-width="1"/>
+      <rect width="222" height="156" rx="12" fill="url(#frostedGlow)"/>
+
+      <line x1="16" y1="52" x2="206" y2="52" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+      <line x1="16" y1="80" x2="206" y2="80" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+      <line x1="16" y1="108" x2="206" y2="108" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+      <line x1="74" y1="28" x2="74" y2="128" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+      <line x1="148" y1="28" x2="148" y2="128" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+
+      <text x="16" y="22" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#A1A1AA" letter-spacing="1.2">
+        SIGNAL // LIVE_OSC
+      </text>
+      <circle cx="202" cy="19" r="2.5" fill="#F4F4F5" class="pulse-dot"/>
+
+      <g clip-path="url(#scopeClip)">
+        <g class="sine-primary">
+          <path d="M 0 80 C 25 36, 25 36, 50 80 C 75 124, 75 124, 100 80 C 125 36, 125 36, 150 80 C 175 124, 175 124, 200 80 C 225 36, 225 36, 250 80 C 275 124, 275 124, 300 80"
+                stroke="#F4F4F5" stroke-opacity="0.9" stroke-width="1.8" fill="none"/>
+        </g>
+        <g class="sine-secondary">
+          <path d="M 0 80 C 25 52, 25 52, 50 80 C 75 108, 75 108, 100 80 C 125 52, 125 52, 150 80 C 175 108, 175 108, 200 80 C 225 52, 225 52, 250 80 C 275 108, 275 108, 300 80"
+                stroke="#A1A1AA" stroke-opacity="0.5" stroke-width="1.2" fill="none"/>
+        </g>
+      </g>
+
+      <text x="16" y="144" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#D4D4D8" letter-spacing="1">
+        MODE: FROSTED
+      </text>
+      <text x="206" y="144" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="9.5" fill="#A1A1AA">
+        18FPS
+      </text>
+    </g>
+
+    <rect x="-10" y="-10" width="880" height="280" fill="url(#heroScan)" class="scan-drift" pointer-events="none"/>
+    <rect x="-20" y="-20" width="900" height="300" filter="url(#grain40)" class="grain-18fps" pointer-events="none"/>
+  </g>
+
+  <rect x="2" y="2" width="856" height="256" rx="16" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.3"/>
+</svg>

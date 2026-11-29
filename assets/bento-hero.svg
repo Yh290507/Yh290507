@@ -1,0 +1,206 @@
+<svg width="860" height="410" viewBox="0 0 860 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Subtle Dot Matrix Pattern -->
+    <pattern id="dotGrid" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#2A2438" fill-opacity="0.65"/>
+    </pattern>
+
+    <!-- Subtle Scanline Pattern -->
+    <pattern id="scanlines" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.02"/>
+    </pattern>
+
+    <!-- Ambient Violet Glow -->
+    <radialGradient id="violetGlow" cx="85%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#4C1D95" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B0A0F" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cardGlow" cx="50%" cy="100%" r="75%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#121118" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .pulse-led {
+      animation: pulseLed 2.2s ease-in-out infinite;
+    }
+    .blink-cursor {
+      animation: blink 1.1s step-end infinite;
+    }
+    .eq-1 { animation: eqBar 1.1s ease-in-out infinite; }
+    .eq-2 { animation: eqBar 0.85s ease-in-out 0.2s infinite; }
+    .eq-3 { animation: eqBar 1.25s ease-in-out 0.4s infinite; }
+    .eq-4 { animation: eqBar 0.95s ease-in-out 0.1s infinite; }
+    .eq-5 { animation: eqBar 1.15s ease-in-out 0.3s infinite; }
+    .eq-6 { animation: eqBar 0.8s ease-in-out 0.5s infinite; }
+    .eq-7 { animation: eqBar 1.3s ease-in-out 0.15s infinite; }
+    .eq-8 { animation: eqBar 1.0s ease-in-out 0.35s infinite; }
+
+    @keyframes pulseLed {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes eqBar {
+      0%, 100% { transform: scaleY(0.35); }
+      50% { transform: scaleY(1); }
+    }
+  </style>
+
+  <!-- Outer Canvas -->
+  <rect width="860" height="410" rx="18" fill="#09080D"/>
+
+  <!-- ================= LEFT HERO CARD ================= -->
+  <g>
+    <rect x="10" y="10" width="490" height="390" rx="14" fill="#111016" stroke="#262133" stroke-width="1.2"/>
+    <rect x="10" y="10" width="490" height="390" rx="14" fill="url(#scanlines)"/>
+
+    <!-- Monogram Badge -->
+    <rect x="34" y="34" width="38" height="38" rx="8" fill="#EDE9FE"/>
+    <text x="53" y="58" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="15" font-weight="700" fill="#111016">
+      YH
+    </text>
+
+    <!-- Handle & Role -->
+    <text x="86" y="49" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="14" font-weight="600" fill="#F4F3F8">
+      Yh290507
+    </text>
+    <text x="86" y="67" font-family="'Consolas', 'Courier New', monospace" font-size="12" fill="#9B95A8">
+      Développeur · UI/UX &amp; Code
+    </text>
+
+    <!-- Main Editorial Statement -->
+    <text x="34" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="22" font-weight="600" fill="#F4F3F8" letter-spacing="-0.3">
+      Je conçois des interfaces sobres,
+    </text>
+    <text x="34" y="152" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="22" font-weight="600" fill="#F4F3F8" letter-spacing="-0.3">
+      des expériences rétro-modernes
+    </text>
+    <text x="34" y="182" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="22" font-weight="600" fill="#C4B5FD" letter-spacing="-0.3">
+      et des projets pensés de bout en bout.
+    </text>
+
+    <!-- Subtle Divider -->
+    <line x1="34" y1="214" x2="476" y2="214" stroke="#221E2D" stroke-width="1"/>
+
+    <!-- Two-Column Bio -->
+    <text x="34" y="246" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#9B95A8">
+      Approche orientée produit et
+    </text>
+    <text x="34" y="266" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#9B95A8">
+      design system : chaque pixel,
+    </text>
+    <text x="34" y="286" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#9B95A8">
+      chaque micro-interaction et
+    </text>
+    <text x="34" y="306" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#9B95A8">
+      chaque ligne de code compte.
+    </text>
+
+    <text x="268" y="246" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#9B95A8">
+      Inspiré par l'esthétique rétro,
+    </text>
+    <text x="268" y="266" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#9B95A8">
+      les interfaces sombres et les
+    </text>
+    <text x="268" y="286" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#9B95A8">
+      animations fluides sans bruit
+    </text>
+    <text x="268" y="306" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#9B95A8">
+      visuel inutile.
+    </text>
+
+    <!-- Terminal Footer Prompt -->
+    <rect x="34" y="344" width="442" height="32" rx="8" fill="#0B0A0F" stroke="#221E2D" stroke-width="1"/>
+    <text x="48" y="364" font-family="'Consolas', 'Courier New', monospace" font-size="12" fill="#8B5CF6">
+      &gt;
+    </text>
+    <text x="64" y="364" font-family="'Consolas', 'Courier New', monospace" font-size="12" fill="#D4D0E0">
+      status: building_something_clean
+    </text>
+    <rect x="296" y="353" width="7" height="14" fill="#A78BFA" class="blink-cursor"/>
+  </g>
+
+  <!-- ================= TOP RIGHT CARD (AMBIANCE & STATUT) ================= -->
+  <g>
+    <rect x="512" y="10" width="338" height="188" rx="14" fill="#111016" stroke="#262133" stroke-width="1.2"/>
+    <rect x="512" y="10" width="338" height="188" rx="14" fill="url(#violetGlow)"/>
+    <rect x="512" y="10" width="338" height="188" rx="14" fill="url(#scanlines)"/>
+
+    <!-- Micro Label -->
+    <circle cx="536" cy="36" r="3.5" fill="#8B5CF6" class="pulse-led"/>
+    <text x="548" y="40" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="600" fill="#A78BFA" letter-spacing="1.4">
+      SYSTEM // ONLINE
+    </text>
+
+    <!-- Retro Window Controls -->
+    <rect x="794" y="27" width="34" height="18" rx="5" fill="#1B1826" stroke="#2E2840" stroke-width="1"/>
+    <circle cx="804" cy="36" r="2.2" fill="#524B66"/>
+    <circle cx="811" cy="36" r="2.2" fill="#524B66"/>
+    <circle cx="818" cy="36" r="2.2" fill="#8B5CF6"/>
+
+    <!-- Big Retro Display -->
+    <text x="534" y="114" font-family="'Consolas', 'Courier New', monospace" font-size="40" font-weight="700" fill="#F4F3F8" letter-spacing="2">
+      UI / UX
+    </text>
+    <text x="536" y="144" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" fill="#9B95A8">
+      Mode sombre · Rétro minimal · Violet
+    </text>
+
+    <!-- Bottom Equalizer Accent -->
+    <g transform="translate(536, 162)">
+      <rect x="0" y="2" width="4" height="14" rx="2" fill="#6D28D9" style="transform-origin: 2px 16px;" class="eq-1"/>
+      <rect x="8" y="0" width="4" height="16" rx="2" fill="#8B5CF6" style="transform-origin: 10px 16px;" class="eq-2"/>
+      <rect x="16" y="3" width="4" height="13" rx="2" fill="#A78BFA" style="transform-origin: 18px 16px;" class="eq-3"/>
+      <rect x="24" y="1" width="4" height="15" rx="2" fill="#8B5CF6" style="transform-origin: 26px 16px;" class="eq-4"/>
+      <rect x="32" y="4" width="4" height="12" rx="2" fill="#6D28D9" style="transform-origin: 34px 16px;" class="eq-5"/>
+      <rect x="40" y="0" width="4" height="16" rx="2" fill="#A78BFA" style="transform-origin: 42px 16px;" class="eq-6"/>
+      <rect x="48" y="3" width="4" height="13" rx="2" fill="#8B5CF6" style="transform-origin: 50px 16px;" class="eq-7"/>
+      <rect x="56" y="2" width="4" height="14" rx="2" fill="#6D28D9" style="transform-origin: 58px 16px;" class="eq-8"/>
+      <text x="72" y="13" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#7E7791">
+        LO-FI &amp; CODE
+      </text>
+    </g>
+  </g>
+
+  <!-- ================= BOTTOM RIGHT CARD (THEME & STACK) ================= -->
+  <g>
+    <rect x="512" y="210" width="338" height="190" rx="14" fill="#111016" stroke="#262133" stroke-width="1.2"/>
+    <rect x="512" y="210" width="338" height="190" rx="14" fill="url(#dotGrid)"/>
+    <rect x="512" y="210" width="338" height="190" rx="14" fill="url(#cardGlow)"/>
+
+    <!-- Micro Label -->
+    <text x="536" y="238" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="600" fill="#9B95A8" letter-spacing="1.4">
+      // IDENTITÉ VISUELLE
+    </text>
+
+    <text x="536" y="274" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" fill="#D4D0E0">
+      Noir profond, grain rétro &amp;
+    </text>
+    <text x="536" y="294" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" fill="#D4D0E0">
+      accents violets maîtrisés.
+    </text>
+
+    <!-- Swatches (inspired by the screenshot's color selector) -->
+    <g transform="translate(536, 322)">
+      <rect x="0" y="0" width="34" height="34" rx="7" fill="#09080D" stroke="#2E2840" stroke-width="1"/>
+      <rect x="44" y="0" width="34" height="34" rx="7" fill="#181523" stroke="#2E2840" stroke-width="1"/>
+      <!-- Active Selected Swatch -->
+      <rect x="86" y="-3" width="40" height="40" rx="9" fill="none" stroke="#EDE9FE" stroke-width="1.6"/>
+      <rect x="90" y="1" width="32" height="32" rx="6" fill="#7C3AED"/>
+      <rect x="136" y="0" width="34" height="34" rx="7" fill="#A78BFA"/>
+      <rect x="180" y="0" width="34" height="34" rx="7" fill="#4C1D95"/>
+      <rect x="224" y="0" width="34" height="34" rx="7" fill="#272136"/>
+    </g>
+
+    <text x="536" y="382" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#7E7791">
+      palette: #09080D · #7C3AED · #A78BFA
+    </text>
+  </g>
+</svg>

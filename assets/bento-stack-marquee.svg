@@ -1,0 +1,224 @@
+<svg width="860" height="236" viewBox="0 0 860 236" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="cardClipM"><rect x="6" y="6" width="848" height="224" rx="14"/></clipPath>
+    <clipPath id="marqueeClip">
+      <rect x="24" y="48" width="812" height="170" rx="8"/>
+    </clipPath>
+    <radialGradient id="stackGlowL" cx="20%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stackGlowR" cx="85%" cy="85%" r="60%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stackPixel" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#FFFFFF" fill-opacity="0.04"/>
+      <rect x="3" y="3" width="2" height="2" fill="#FFFFFF" fill-opacity="0.025"/>
+    </pattern>
+    <pattern id="stackScan" x="0" y="0" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.04"/>
+    </pattern>
+    <linearGradient id="frostedM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+    </linearGradient>
+    <filter id="grain40M" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="23" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.40"/>
+      </feComponentTransfer>
+    </filter>
+    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E0E12" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0E0E12" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E0E12" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0E0E12" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Exact 8 Stack Icons: Python, React, Next.js, C#, Django, HTML, CSS, JavaScript (800px) -->
+    <g id="stackSet">
+      <!-- 1. Python -->
+      <g transform="translate(0,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <path d="M39 17 C32 17 31 20 31 24 V28 H40 V30 H27 C23 30 22 33 22 37 C22 41 24 44 28 44 H32 V39 C32 36 34 34 38 34 H45 C47 34 49 32 49 29 V22 C49 19 46 17 39 17 Z" stroke="#E4E4E7" stroke-width="1.3" fill="#FFFFFF" fill-opacity="0.08"/>
+        <circle cx="35" cy="22" r="1.5" fill="#F4F4F5"/>
+        <path d="M39 47 C46 47 47 44 47 40 V36 H38 V34 H51 C55 34 56 31 56 27 C56 23 54 20 50 20 H46 V25 C46 28 44 30 40 30 H33 C31 30 29 32 29 35 V42 C29 45 32 47 39 47 Z" stroke="#D4D4D8" stroke-width="1.3" fill="none"/>
+      </g>
+      <!-- 2. React -->
+      <g transform="translate(100,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <circle cx="39" cy="32" r="3.2" fill="#F4F4F5"/>
+        <ellipse cx="39" cy="32" rx="16" ry="6.5" stroke="#E4E4E7" stroke-width="1.3" fill="none"/>
+        <ellipse cx="39" cy="32" rx="16" ry="6.5" stroke="#E4E4E7" stroke-width="1.3" fill="none" transform="rotate(60 39 32)"/>
+        <ellipse cx="39" cy="32" rx="16" ry="6.5" stroke="#E4E4E7" stroke-width="1.3" fill="none" transform="rotate(120 39 32)"/>
+      </g>
+      <!-- 3. Next.js -->
+      <g transform="translate(200,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <circle cx="39" cy="32" r="15" stroke="#F4F4F5" stroke-width="1.3" fill="#0B0B0D"/>
+        <path d="M33 40 V24 L47 42" stroke="#E4E4E7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="45" y1="24" x2="45" y2="33" stroke="#F4F4F5" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+      <!-- 4. C# -->
+      <g transform="translate(300,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <polygon points="39,15 54,23.5 54,40.5 39,49 24,40.5 24,23.5" stroke="#E4E4E7" stroke-width="1.3" fill="#FFFFFF" fill-opacity="0.06"/>
+        <text x="39" y="37" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" font-weight="700" fill="#F4F4F5">C#</text>
+      </g>
+      <!-- 5. Django -->
+      <g transform="translate(400,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <rect x="22" y="16" width="34" height="32" rx="7" fill="#FFFFFF" fill-opacity="0.08" stroke="#E4E4E7" stroke-width="1.2"/>
+        <text x="39" y="37" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" font-weight="700" fill="#F4F4F5">dj</text>
+      </g>
+      <!-- 6. HTML -->
+      <g transform="translate(500,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <path d="M27 18 H51 L49 43 L39 46 L29 43 Z" stroke="#E4E4E7" stroke-width="1.4" fill="#FFFFFF" fill-opacity="0.06"/>
+        <path d="M33 25 H45 M33 31 H44 L43 38 L39 39.5 L35 38" stroke="#F4F4F5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- 7. CSS -->
+      <g transform="translate(600,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <path d="M27 18 H51 L49 43 L39 46 L29 43 Z" stroke="#D4D4D8" stroke-width="1.4" fill="#FFFFFF" fill-opacity="0.04"/>
+        <path d="M33 26 H45 L34 32 H44 L43 38 L39 39.5 L35 38" stroke="#F4F4F5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <!-- 8. JavaScript -->
+      <g transform="translate(700,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <rect x="23" y="16" width="32" height="32" rx="6" fill="#FFFFFF" fill-opacity="0.08" stroke="#D4D4D8" stroke-width="1.2"/>
+        <text x="39" y="37" text-anchor="middle" font-family="'Consolas', monospace" font-size="14" font-weight="700" fill="#F4F4F5">JS</text>
+      </g>
+    </g>
+
+    <!-- Exact 4 Tools Icons (repeated x2 in 800px track): VS Code, Git, GitHub, Antigravity -->
+    <g id="toolsSet">
+      <!-- 1. VS Code -->
+      <g transform="translate(0,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <path d="M27 25 L44 40 L51 37 V23 L44 20 L27 35" stroke="#E4E4E7" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+        <path d="M44 20 V40" stroke="#F4F4F5" stroke-width="1.5"/>
+      </g>
+      <!-- 2. Git -->
+      <g transform="translate(100,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <circle cx="33" cy="23" r="3.5" stroke="#F4F4F5" stroke-width="1.4"/>
+        <circle cx="33" cy="41" r="3.5" stroke="#D4D4D8" stroke-width="1.4"/>
+        <circle cx="46" cy="29" r="3.5" stroke="#E4E4E7" stroke-width="1.4"/>
+        <line x1="33" y1="26.5" x2="33" y2="37.5" stroke="#D4D4D8" stroke-width="1.4"/>
+        <path d="M33 37.5 C33 33 46 34 46 32.5" stroke="#F4F4F5" stroke-width="1.4" fill="none"/>
+      </g>
+      <!-- 3. GitHub -->
+      <g transform="translate(200,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <circle cx="39" cy="32" r="14" stroke="#E4E4E7" stroke-width="1.3"/>
+        <path d="M34 44 V39 C31 39.5 30 37.5 29 36.5 M44 44 V39 C44 37.5 43.5 36.5 42.5 36 C46 35.5 49 34 49 29.5 C49 28 48.5 26.8 47.5 25.8 C48 24.8 48 23.2 47.3 22 C47.3 22 46 21.6 43.5 23.3 C41.5 22.8 39.5 22.8 37.5 23.3 C35 21.6 33.7 22 33.7 22 C33 23.2 33 24.8 33.5 25.8 C32.5 26.8 32 28 32 29.5 C32 34 35 35.5 38.5 36" stroke="#F4F4F5" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+      </g>
+      <!-- 4. Antigravity -->
+      <g transform="translate(300,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <path d="M39 18 L43 28 L53 32 L43 36 L39 46 L35 36 L25 32 L35 28 Z" stroke="#F4F4F5" stroke-width="1.3" fill="#FFFFFF" fill-opacity="0.10"/>
+        <ellipse cx="39" cy="32" rx="16" ry="6" stroke="#A1A1AA" stroke-width="1" fill="none" transform="rotate(-25 39 32)"/>
+      </g>
+      <!-- 5. VS Code (repeat) -->
+      <g transform="translate(400,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <path d="M27 25 L44 40 L51 37 V23 L44 20 L27 35" stroke="#E4E4E7" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+        <path d="M44 20 V40" stroke="#F4F4F5" stroke-width="1.5"/>
+      </g>
+      <!-- 6. Git (repeat) -->
+      <g transform="translate(500,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <circle cx="33" cy="23" r="3.5" stroke="#F4F4F5" stroke-width="1.4"/>
+        <circle cx="33" cy="41" r="3.5" stroke="#D4D4D8" stroke-width="1.4"/>
+        <circle cx="46" cy="29" r="3.5" stroke="#E4E4E7" stroke-width="1.4"/>
+        <line x1="33" y1="26.5" x2="33" y2="37.5" stroke="#D4D4D8" stroke-width="1.4"/>
+        <path d="M33 37.5 C33 33 46 34 46 32.5" stroke="#F4F4F5" stroke-width="1.4" fill="none"/>
+      </g>
+      <!-- 7. GitHub (repeat) -->
+      <g transform="translate(600,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <circle cx="39" cy="32" r="14" stroke="#E4E4E7" stroke-width="1.3"/>
+        <path d="M34 44 V39 C31 39.5 30 37.5 29 36.5 M44 44 V39 C44 37.5 43.5 36.5 42.5 36 C46 35.5 49 34 49 29.5 C49 28 48.5 26.8 47.5 25.8 C48 24.8 48 23.2 47.3 22 C47.3 22 46 21.6 43.5 23.3 C41.5 22.8 39.5 22.8 37.5 23.3 C35 21.6 33.7 22 33.7 22 C33 23.2 33 24.8 33.5 25.8 C32.5 26.8 32 28 32 29.5 C32 34 35 35.5 38.5 36" stroke="#F4F4F5" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+      </g>
+      <!-- 8. Antigravity (repeat) -->
+      <g transform="translate(700,0)">
+        <rect width="78" height="64" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.2"/>
+        <path d="M39 18 L43 28 L53 32 L43 36 L39 46 L35 36 L25 32 L35 28 Z" stroke="#F4F4F5" stroke-width="1.3" fill="#FFFFFF" fill-opacity="0.10"/>
+        <ellipse cx="39" cy="32" rx="16" ry="6" stroke="#A1A1AA" stroke-width="1" fill="none" transform="rotate(-25 39 32)"/>
+      </g>
+    </g>
+  </defs>
+
+  <style>
+    .marquee-rtl { animation: scrollRTL 10.5s linear infinite; }
+    .marquee-ltr { animation: scrollLTR 10.5s linear infinite; }
+    .aura-drift { animation: auraDrift 6.5s ease-in-out infinite alternate; }
+    .grain-18fps { animation: grainJitter 0.5s steps(9, end) infinite; mix-blend-mode: soft-light; }
+    .scan-drift { animation: scanDrift 3.2s linear infinite; }
+    @keyframes scrollRTL { 0% { transform: translateX(0px); } 100% { transform: translateX(-800px); } }
+    @keyframes scrollLTR { 0% { transform: translateX(-800px); } 100% { transform: translateX(0px); } }
+    @keyframes auraDrift { 0% { transform: translate(-20px, -10px); } 100% { transform: translate(20px, 12px); } }
+    @keyframes grainJitter {
+      0% { transform: translate(0px, 0px); }
+      11% { transform: translate(-8px, 5px); }
+      22% { transform: translate(6px, -7px); }
+      33% { transform: translate(-5px, -4px); }
+      44% { transform: translate(9px, 4px); }
+      55% { transform: translate(-4px, 8px); }
+      66% { transform: translate(7px, -3px); }
+      77% { transform: translate(-9px, -6px); }
+      88% { transform: translate(4px, 7px); }
+      100% { transform: translate(0px, 0px); }
+    }
+    @keyframes scanDrift { 0% { transform: translateY(0px); } 100% { transform: translateY(4px); } }
+  </style>
+
+  <rect width="860" height="236" rx="18" fill="#08080A"/>
+
+  <g clip-path="url(#cardClipM)">
+    <rect x="6" y="6" width="848" height="224" rx="14" fill="#0B0B0E"/>
+    <g class="aura-drift">
+      <rect x="-40" y="-30" width="940" height="296" fill="url(#stackGlowL)"/>
+      <rect x="-40" y="-30" width="940" height="296" fill="url(#stackGlowR)"/>
+    </g>
+    <rect x="6" y="6" width="848" height="224" rx="14" fill="url(#frostedM)"/>
+    <rect x="6" y="6" width="848" height="224" rx="14" fill="url(#stackPixel)"/>
+
+    <text x="30" y="34" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="600" fill="#F4F4F5" letter-spacing="1.4">
+      // 05. STACK &amp; OUTILS
+    </text>
+    <text x="830" y="34" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#A1A1AA">
+      STACK ←  ·  OUTILS →
+    </text>
+
+    <g clip-path="url(#marqueeClip)">
+      <g transform="translate(24, 56)">
+        <g class="marquee-rtl">
+          <use href="#stackSet" x="0" y="0"/>
+          <use href="#stackSet" x="800" y="0"/>
+        </g>
+      </g>
+
+      <g transform="translate(24, 136)">
+        <g class="marquee-ltr">
+          <use href="#toolsSet" x="0" y="0"/>
+          <use href="#toolsSet" x="800" y="0"/>
+        </g>
+      </g>
+
+      <rect x="24" y="48" width="56" height="170" fill="url(#fadeLeft)"/>
+      <rect x="780" y="48" width="56" height="170" fill="url(#fadeRight)"/>
+    </g>
+
+    <rect x="-10" y="-4" width="880" height="245" fill="url(#stackScan)" class="scan-drift" pointer-events="none"/>
+    <rect x="-16" y="-16" width="892" height="268" filter="url(#grain40M)" class="grain-18fps" pointer-events="none"/>
+  </g>
+
+  <rect x="6" y="6" width="848" height="224" rx="14" stroke="#E4E4E7" stroke-opacity="0.45" stroke-width="1.3"/>
+</svg>
