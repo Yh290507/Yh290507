@@ -4,44 +4,22 @@
       <rect x="14" y="14" width="68" height="68" rx="8"/>
     </clipPath>
   </defs>
-
   <style>
     .eq1 { animation: eq 0.9s ease-in-out infinite; transform-origin: bottom; }
     .eq2 { animation: eq 0.7s ease-in-out 0.2s infinite; transform-origin: bottom; }
     .eq3 { animation: eq 1.1s ease-in-out 0.4s infinite; transform-origin: bottom; }
     .eq4 { animation: eq 0.8s ease-in-out 0.1s infinite; transform-origin: bottom; }
-    @keyframes eq {
-      0%, 100% { transform: scaleY(0.35); }
-      50% { transform: scaleY(1); }
-    }
+    @keyframes eq { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
   </style>
-
-  <!-- Card Background -->
   <rect x="1" y="1" width="378" height="94" rx="12" fill="#0D0D0F" stroke="#3F3F46" stroke-width="1.2"/>
-
-  <!-- Small Cover Placeholder (replaced with base64 cover by Action) -->
   <g clip-path="url(#coverClip)">
     <rect x="14" y="14" width="68" height="68" rx="8" fill="#18181B"/>
-    <circle cx="48" cy="48" r="18" stroke="#52525B" stroke-width="1.5" fill="none"/>
-    <circle cx="48" cy="48" r="5" fill="#71717A"/>
-    <!--SPOTIFY_COVER_IMAGE-->
+    <image x="14" y="14" width="68" height="68" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIAdgB2AAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gOTAK/9sAQwADAgIDAgIDAwMDBAMDBAUIBQUEBAUKBwcGCAwKDAwLCgsLDQ4SEA0OEQ4LCxAWEBETFBUVFQwPFxgWFBgSFBUU/8AACwgAQABAAQERAP/EAB0AAAAHAQEBAAAAAAAAAAAAAAUHBgQIAwIBCQD/xAA0EAACAQMDAgQEBQIHAAAAAAABAgMEEQUAIQYSMQdRQRNhCDJxIoEUFZHBI0JDc4Kx0fD/2gAIAQEAAD8A8zq2eV1SEzySwx/QjMSqfYemqIkZnVQtyfTS1xixwUgRowtxuNJfMrEtaywp0LoUwuHozNTzVrNJTXu8SnpJHlf00ZviLyuKfgeLxGO5JNWe7GsZoYiT1LsFT6b+lrFje35aM/CeFtfxjgMNNyTPtUT1kC00MU3uSS062BkpobkKmzAMbjYeWiCyWZoavJTUOIjEECJ+F4h0nqvYkb/hJFr7n4aQEUUzvZV6m+2lVisSJoAzTQwSj/DJcH+bW0J/slV/lmKb/TlVv66CchxqpeUvJFKn+w21TUg0lGyG5sLXtoIoopTOJoXMUsZDq67EEbgjQzk/EjlWRxi4usztZPRRs5ELSbXb6t+5vqrimLqJ6mSRJjSsiArYA9YJ7WPcaXkeKp0PUIFB+A0/ixFIyjqj12Tj1Gy9raQWYzkkFc9LjUkQKdpi5sw8xbX2Nmq8lOafIuyQ3+s77+Xnp4+ChjpnNIFeVtg3VcaDsbw6c1IlqukRg3Kg3vrXJVjpsxRBSyoBYiLYgfC2sN4gZCBiJKaP8mNj9j66E8N4kVFbXQUxpEX3GC9fuWt8d9K3kn6p+N11RRMJFjQF5FvYIW6bj+dGH4FfK7X82oKOvrKxYRV1CRh5I+spHsA1vj1fxqz5jPlgyHhVD+7YSoXI4hQP1klNdTFJc9JCHsvpcG19EVQ1srY+qkW6tHuCw77C+gCu5JViVozIdvjYaqpM60au0gWSUOjR9Yuosb7/AA0EJKFCq6BlHrbcD107wk6rlaN1VYuidX6vI38/LR513iBDhspHQ49qargr0jpKqGNgwKXUncetxqaXB6jKUlBQZXieQxzUtRGC9FkI+mOJ7bkWF9++24J7aJz5sPGLIpwzIY444Q+5OKc1kMvVGzKxJABHYFbb799tQ347WvUUeSaU3Ptf0OkzVVP6idpALA+mnELK1PYHo2Nza9/LTBbs3fTyKPawtp9jRJT1fvxyrG8I9xSzAdvK/c/DU0vAHls3L8JjqaKQI2+0C9c4lQgkBCQLbgkna2iy+bzwz5rx7JR5bLVAruLyTFKSeMCPoke7lXjvs3ffcaIjErElHULGfrjIYn7aTNha99dSToOpZc4+W3CchjlrMUP2ivO5WIf2WPxX0/K2o6cn4Zk+F5R6HJQ+243SRd0kHmp0HxqAB5k2toyfCPxlrPCvlsNSu2DcdNXQxklWBUAsL3IJKqTbY/bRock+Z+Dxn8EOcYXlbUePzUMkEuGhiiZjKgkF16jf8QUG7Ei99Rmw9zVtGWKqyEG2gqWPoaw31gjfXofHUEKbbed+4J+P/v8AnSJ8TuD03OcBLSlQlUv46ea30P8A9HsdRIloWw2YelyMDK9PL0zRdXSTY7gHe1/PTaqdHdygsjEkAm5A9N9Yx8KtUFCoLuCFJO17dvz1qmHsVgbuSDtphLGSRt6arEZ1/9k=" preserveAspectRatio="xMidYMid slice"/>
   </g>
-
-  <!-- Status -->
   <circle cx="100" cy="26" r="3" fill="#FAFAFA"/>
-  <text id="spotify-status" x="110" y="30" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="600" fill="#A1A1AA" letter-spacing="0.8">
-    DERNIÈRE ÉCOUTE
-  </text>
-
-  <!-- Track & Artist -->
-  <text id="spotify-track" x="96" y="53" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#FAFAFA">
-    Connectez les secrets Spotify
-  </text>
-  <text id="spotify-artist" x="96" y="73" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#A1A1AA">
-    En attente de synchronisation
-  </text>
-
-  <!-- Mini Equalizer Bars on the Right -->
+  <text id="spotify-status" x="110" y="30" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="600" fill="#A1A1AA" letter-spacing="0.8">DERNIÈRE ÉCOUTE</text>
+  <text id="spotify-track" x="96" y="53" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#FAFAFA">Ghosts</text>
+  <text id="spotify-artist" x="96" y="73" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#A1A1AA">Current Joys</text>
   <g transform="translate(334, 48)">
     <rect x="0" y="0" width="3.5" height="18" rx="1.75" fill="#E4E4E7" style="transform-origin: 1.75px 18px;" class="eq1"/>
     <rect x="7" y="0" width="3.5" height="24" rx="1.75" fill="#FAFAFA" style="transform-origin: 8.75px 24px;" class="eq2"/>
