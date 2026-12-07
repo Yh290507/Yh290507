@@ -149,7 +149,7 @@
       </text>
       <!-- Live Clock Placeholder updated by GitHub Action -->
       <text id="clock-time" x="546" y="122" font-family="'Consolas', 'Courier New', monospace" font-size="18" font-weight="700" fill="#D4D4D8" letter-spacing="1">
-        21:48 GMT · Côte d'Ivoire
+        00:02 GMT · Côte d'Ivoire
       </text>
 
       <rect x="546" y="142" width="276" height="30" rx="6" fill="#18181B" stroke="#D4D4D8" stroke-opacity="0.40" stroke-width="1"/>
