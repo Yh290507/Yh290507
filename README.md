@@ -14,14 +14,14 @@
 
   <br/>
 
-  <!-- 07. SPOTIFY : ÉCOUTE EN CE MOMENT / DERNIÈRE ÉCOUTE -->
+  <!-- 07. SPOTIFY : ÉCOUTE EN CE MOMENT / DERNIÈRE ÉCOUTE (Temps réel Vercel) -->
   <p>
     <sub><code>07 · SPOTIFY</code></sub>
   </p>
   <p>
     <a href="https://open.spotify.com/user/31ptwpvc6oszh5qlbbwx6qcjag2i">
       <img
-        src="./assets/spotify-card.svg"
+        src="https://yh290507.vercel.app/api/spotify"
         alt="Spotify"
         width="380"
       />
