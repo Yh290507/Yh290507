@@ -19,11 +19,11 @@
     <sub><code>07 · SPOTIFY</code></sub>
   </p>
   <p>
-    <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31ptwpvc6oszh5qlbbwx6qcjag2i&redirect=true">
+    <a href="https://open.spotify.com/user/31ptwpvc6oszh5qlbbwx6qcjag2i">
       <img
-        src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ptwpvc6oszh5qlbbwx6qcjag2i&cover_image=true&theme=novatorem&show_offline=true&background_color=0d0d0f&interchange=true&profanity=true&hide_remaster=true&bar_color=e4e4e7&bar_color_cover=false"
+        src="./assets/spotify-card.svg"
         alt="Spotify"
-        width="340"
+        width="380"
       />
     </a>
   </p>
