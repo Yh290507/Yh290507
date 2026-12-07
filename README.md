@@ -1,9 +1,9 @@
 <div align="center">
 
   <!-- 00. HERO ID CARD (Noir Poudré) -->
-  <img src="./assets/hero-id.svg" alt="Yh290507 Retro ID Card" width="100%" />
+  <img src="./assets/hero-id.svg" alt="Yh290507" width="100%" />
 
-  <!-- 01-03. BENTO : PROFIL + VISION FUTURE / STATUT / EN CE MOMENT -->
+  <!-- 01-03. BENTO : PROFIL + VISION FUTURE / LOCALISATION / EN CE MOMENT -->
   <img src="./assets/bento-about-vision.svg" alt="Profil, Vision Future et En ce moment" width="100%" />
 
   <!-- 04. BENTO : PROJETS CHOISIS (Chaque ligne est directement cliquable vers son repo !) -->
@@ -14,39 +14,47 @@
 
   <br/>
 
-  <!-- 07. SPOTIFY : DERNIÈRE ÉCOUTE (Format compact noir poudré) -->
+  <!-- 07. SPOTIFY : ÉCOUTE EN CE MOMENT / DERNIÈRE ÉCOUTE -->
   <p>
-    <sub><code>// 07. DERNIÈRE ÉCOUTE — SPOTIFY</code></sub>
+    <sub><code>07 · SPOTIFY</code></sub>
   </p>
   <p>
     <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31ptwpvc6oszh5qlbbwx6qcjag2i&redirect=true">
       <img
         src="https://spotify-github-profile.kittinanx.com/api/view?uid=31ptwpvc6oszh5qlbbwx6qcjag2i&cover_image=true&theme=novatorem&show_offline=true&background_color=0d0d0f&interchange=true&profanity=true&hide_remaster=true&bar_color=e4e4e7&bar_color_cover=false"
-        alt="Dernière écoute Spotify"
+        alt="Spotify"
         width="340"
       />
     </a>
   </p>
 
-  <!-- 08. PROFILE SIGN + GITHUB STATS + LANGAGE STACK -->
-  <img src="./assets/profile-sign.svg" alt="Profile Sign Yh290507" width="100%" />
+  <!-- 08. STATISTIQUES & LANGAGES (Endpoints fiables) -->
+  <img src="./assets/profile-sign.svg" alt="Statistiques Yh290507" width="100%" />
 
   <p>
     <img
-      src="https://github-readme-stats.vercel.app/api?username=Yh290507&show_icons=true&bg_color=0d0d0f&title_color=fafafa&text_color=d4d4d8&icon_color=a1a1aa&border_color=52525b&border_radius=14&hide_rank=false"
-      alt="GitHub Stats Yh290507"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yh290507&theme=transparent"
+      alt="GitHub Profile Summary Yh290507"
       height="165"
     />
     <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yh290507&layout=compact&bg_color=0d0d0f&title_color=fafafa&text_color=d4d4d8&border_color=52525b&border_radius=14"
-      alt="Langage Stack Yh290507"
+      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Yh290507&theme=transparent"
+      alt="Langages Yh290507"
       height="165"
+    />
+  </p>
+
+  <p>
+    <img
+      src="https://streak-stats.demolab.com/?user=Yh290507&background=0d0d0f&border=52525b&stroke=27272a&ring=fafafa&fire=fafafa&currStreakLabel=fafafa&sideNums=fafafa&currStreakNum=fafafa&sideLabels=d4d4d8&dates=a1a1aa&border_radius=14"
+      alt="GitHub Streak Yh290507"
+      height="160"
     />
   </p>
 
   <!-- 09. RESTONS EN CONTACT -->
   <p>
-    <sub><code>// 09. RESTONS EN CONTACT</code></sub>
+    <sub><code>09 · RESTONS EN CONTACT</code></sub>
   </p>
   <p>
     <a href="https://github.com/Yh290507">

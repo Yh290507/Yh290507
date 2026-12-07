@@ -1,56 +1,43 @@
-<svg width="860" height="450" viewBox="0 0 860 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="860" height="430" viewBox="0 0 860 430" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <radialGradient id="powderMistA" cx="25%" cy="80%" r="65%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.065"/>
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
       <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="powderMistB" cx="85%" cy="20%" r="70%">
-      <stop offset="0%" stop-color="#E4E4E7" stop-opacity="0.075"/>
+      <stop offset="0%" stop-color="#E4E4E7" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
     </radialGradient>
     <pattern id="bentoPixel" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="2" height="2" fill="#FFFFFF" fill-opacity="0.035"/>
-      <rect x="3" y="3" width="2" height="2" fill="#FFFFFF" fill-opacity="0.02"/>
+      <rect x="0" y="0" width="2" height="2" fill="#FFFFFF" fill-opacity="0.03"/>
+      <rect x="3" y="3" width="2" height="2" fill="#FFFFFF" fill-opacity="0.015"/>
     </pattern>
     <pattern id="bentoScan" x="0" y="0" width="4" height="3" patternUnits="userSpaceOnUse">
       <rect width="4" height="1" fill="#000000" fill-opacity="0.70"/>
-      <rect y="1" width="4" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
+      <rect y="1" width="4" height="1" fill="#FFFFFF" fill-opacity="0.05"/>
     </pattern>
-    <linearGradient id="shimmerCard" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.045"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="grain40B" x="-10%" y="-10%" width="120%" height="120%">
+    <filter id="grain93B" x="-10%" y="-10%" width="120%" height="120%">
       <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="11" stitchTiles="stitch"/>
       <feColorMatrix type="saturate" values="0"/>
       <feComponentTransfer>
         <feFuncA type="linear" slope="0.93"/>
       </feComponentTransfer>
     </filter>
-    <clipPath id="clipLeft"><rect x="6" y="6" width="504" height="438" rx="14"/></clipPath>
-    <clipPath id="clipTopR"><rect x="522" y="6" width="332" height="186" rx="14"/></clipPath>
-    <clipPath id="clipBotR"><rect x="522" y="204" width="332" height="240" rx="14"/></clipPath>
+    <clipPath id="clipLeft"><rect x="6" y="6" width="504" height="418" rx="14"/></clipPath>
+    <clipPath id="clipTopR"><rect x="522" y="6" width="332" height="176" rx="14"/></clipPath>
+    <clipPath id="clipBotR"><rect x="522" y="194" width="332" height="230" rx="14"/></clipPath>
   </defs>
 
   <style>
-    .card-border { transition: stroke-opacity 0.25s ease, stroke 0.25s ease; }
-    .card-group:hover .card-border { stroke-opacity: 0.9; stroke: #FAFAFA; }
-    .pulse-status { animation: pulseStatus 1.2s ease-in-out infinite; }
-    .blink-cursor { animation: blinkCursor 0.7s step-end infinite; }
+    .pulse-status { animation: pulseStatus 1.4s ease-in-out infinite; }
     .mist-move-1 { animation: mistMove1 6.5s ease-in-out infinite alternate; }
     .mist-move-2 { animation: mistMove2 5.5s ease-in-out infinite alternate; }
-    .bar-breathe { animation: barBreathe 2.4s ease-in-out infinite; }
-    .shimmer-sweep { animation: shimmerSweep 7s ease-in-out infinite; }
-    .grain-18fps { animation: grainJitter 0.3s steps(9, end) infinite; mix-blend-mode: soft-light; }
+    .grain-30fps { animation: grainJitter 0.3s steps(9, end) infinite; mix-blend-mode: soft-light; }
     .scan-drift { animation: scanDrift 3.4s linear infinite; }
 
     @keyframes pulseStatus { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
-    @keyframes blinkCursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
     @keyframes mistMove1 { 0% { transform: translate(-20px, 14px); } 100% { transform: translate(24px, -16px); } }
     @keyframes mistMove2 { 0% { transform: translate(16px, -12px); } 100% { transform: translate(-20px, 16px); } }
-    @keyframes barBreathe { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.3; } }
-    @keyframes shimmerSweep { 0% { transform: translateX(-350px); } 60%, 100% { transform: translateX(700px); } }
     @keyframes grainJitter {
       0% { transform: translate(0px, 0px); }
       11% { transform: translate(-8px, 5px); }
@@ -66,141 +53,128 @@
     @keyframes scanDrift { 0% { transform: translateY(0px); } 100% { transform: translateY(4px); } }
   </style>
 
-  <rect width="860" height="450" rx="18" fill="#08080A"/>
+  <rect width="860" height="430" rx="18" fill="#08080A"/>
 
-  <!-- ================= LEFT BIG CARD: PROFIL + VISION FUTURE ================= -->
-  <g class="card-group">
-    <g clip-path="url(#clipLeft)">
-      <rect x="6" y="6" width="504" height="438" rx="14" fill="#0D0D0F"/>
-      <g class="mist-move-1">
-        <rect x="-40" y="-40" width="600" height="520" fill="url(#powderMistA)"/>
-      </g>
-      <rect x="0" y="6" width="220" height="438" fill="url(#shimmerCard)" class="shimmer-sweep"/>
-      <rect x="6" y="6" width="504" height="438" rx="14" fill="url(#bentoPixel)"/>
-
-      <text x="32" y="38" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#A1A1AA" letter-spacing="1.4">
-        // 01. PROFIL &amp; PARCOURS
-      </text>
-
-      <text x="32" y="78" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="21" font-weight="600" fill="#FAFAFA" letter-spacing="-0.2">
-        Étudiant en L2 IT (Génie Logiciel)
-      </text>
-      <text x="32" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="21" font-weight="600" fill="#D4D4D8" letter-spacing="-0.2">
-        à IIT Grand-Bassam.
-      </text>
-
-      <!-- Clean full-width editorial bio -->
-      <text x="32" y="146" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" fill="#D4D4D8">
-        Passionné par le design et le code, j'aime concevoir des
-      </text>
-      <text x="32" y="170" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" fill="#D4D4D8">
-        interfaces web fonctionnelles, sobres et très esthétiques.
-      </text>
-      <text x="32" y="194" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" fill="#A1A1AA">
-        Je soigne chaque détail, de l'architecture au rendu final.
-      </text>
-
-      <line x1="32" y1="224" x2="484" y2="224" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
-
-      <!-- VISION FUTURE SUBSECTION (Reordered, Masculine) -->
-      <rect x="32" y="246" width="452" height="172" rx="12" fill="#131316" stroke="#D4D4D8" stroke-opacity="0.30" stroke-width="1"/>
-      <rect x="32" y="246" width="4" height="172" rx="2" fill="#FAFAFA" class="bar-breathe"/>
-
-      <text x="52" y="276" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA" letter-spacing="1.4">
-        // VISION FUTURE
-      </text>
-
-      <text x="52" y="310" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#FAFAFA">
-        • Maîtriser plus de la moitié des langages de prog.
-      </text>
-      <text x="52" y="340" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="500" fill="#D4D4D8">
-        • Devenir développeur full-stack en freelance
-      </text>
-      <text x="52" y="370" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="500" fill="#D4D4D8">
-        • Fonder ma propre entreprise de data engineering
-      </text>
-      <text x="52" y="400" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#8E8E93">
-        roadmap: IIT Grand-Bassam -&gt; Data Engineering
-      </text>
-      <rect x="366" y="390" width="6" height="11" fill="#FAFAFA" class="blink-cursor"/>
-
-      <rect x="0" y="-4" width="520" height="458" fill="url(#bentoScan)" class="scan-drift" pointer-events="none"/>
-      <rect x="-14" y="-14" width="540" height="480" filter="url(#grain40B)" class="grain-18fps" pointer-events="none"/>
+  <!-- ================= 01. PROFIL & PARCOURS ================= -->
+  <g clip-path="url(#clipLeft)">
+    <rect x="6" y="6" width="504" height="418" rx="14" fill="#0D0D0F"/>
+    <g class="mist-move-1">
+      <rect x="-40" y="-40" width="600" height="500" fill="url(#powderMistA)"/>
     </g>
-    <rect x="6" y="6" width="504" height="438" rx="14" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3" class="card-border"/>
+    <rect x="6" y="6" width="504" height="418" rx="14" fill="url(#bentoPixel)"/>
+
+    <text x="32" y="38" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#A1A1AA" letter-spacing="1.4">
+      01 · PROFIL &amp; PARCOURS
+    </text>
+
+    <text x="32" y="78" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="21" font-weight="600" fill="#FAFAFA" letter-spacing="-0.2">
+      Étudiant en L2 IT (Génie Logiciel)
+    </text>
+    <text x="32" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="21" font-weight="600" fill="#D4D4D8" letter-spacing="-0.2">
+      à IIT Grand-Bassam.
+    </text>
+
+    <text x="32" y="146" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" fill="#D4D4D8">
+      Passionné par le design et le code, j'aime concevoir des
+    </text>
+    <text x="32" y="170" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" fill="#D4D4D8">
+      interfaces web fonctionnelles, sobres et très esthétiques.
+    </text>
+    <text x="32" y="194" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" fill="#A1A1AA">
+      Je soigne chaque détail, de l'architecture au rendu final.
+    </text>
+
+    <line x1="32" y1="224" x2="484" y2="224" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+
+    <!-- VISION FUTURE -->
+    <rect x="32" y="246" width="452" height="154" rx="12" fill="#131316" stroke="#D4D4D8" stroke-opacity="0.28" stroke-width="1"/>
+    <rect x="32" y="246" width="4" height="154" rx="2" fill="#FAFAFA"/>
+
+    <text x="52" y="276" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#FAFAFA" letter-spacing="1.4">
+      VISION FUTURE
+    </text>
+
+    <text x="52" y="310" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="600" fill="#FAFAFA">
+      • Maîtriser plus de la moitié des langages de prog.
+    </text>
+    <text x="52" y="340" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="500" fill="#D4D4D8">
+      • Devenir développeur full-stack en freelance
+    </text>
+    <text x="52" y="370" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" font-weight="500" fill="#D4D4D8">
+      • Fonder ma propre entreprise de data engineering
+    </text>
+
+    <rect x="0" y="-4" width="520" height="438" fill="url(#bentoScan)" class="scan-drift" pointer-events="none"/>
+    <rect x="-14" y="-14" width="540" height="460" filter="url(#grain93B)" class="grain-30fps" pointer-events="none"/>
   </g>
+  <rect x="6" y="6" width="504" height="418" rx="14" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3"/>
 
-  <!-- ================= TOP RIGHT CARD: STATUT & HEURE ACTUELLE ================= -->
-  <g class="card-group">
-    <g clip-path="url(#clipTopR)">
-      <rect x="522" y="6" width="332" height="186" rx="14" fill="#0D0D0F"/>
-      <g class="mist-move-2">
-        <rect x="490" y="-30" width="400" height="250" fill="url(#powderMistB)"/>
-      </g>
-      <rect x="522" y="6" width="332" height="186" rx="14" fill="url(#bentoPixel)"/>
-
-      <circle cx="546" cy="36" r="3.5" fill="#FAFAFA" class="pulse-status"/>
-      <text x="558" y="40" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#A1A1AA" letter-spacing="1.4">
-        // 02. SYSTEM_STATUS
-      </text>
-
-      <text x="546" y="88" font-family="'Consolas', 'Courier New', monospace" font-size="24" font-weight="700" fill="#FAFAFA" letter-spacing="0.5">
-        GRAND-BASSAM, CI
-      </text>
-      <!-- Live Clock Placeholder updated by GitHub Action -->
-      <text id="clock-time" x="546" y="122" font-family="'Consolas', 'Courier New', monospace" font-size="18" font-weight="700" fill="#D4D4D8" letter-spacing="1">
-        00:02 GMT · Côte d'Ivoire
-      </text>
-
-      <rect x="546" y="142" width="276" height="30" rx="6" fill="#18181B" stroke="#D4D4D8" stroke-opacity="0.40" stroke-width="1"/>
-      <text x="684" y="161" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#FAFAFA">
-        OPEN: STAGE · ALTERNANCE · FREELANCE
-      </text>
-
-      <rect x="516" y="-4" width="346" height="206" fill="url(#bentoScan)" class="scan-drift" pointer-events="none"/>
-      <rect x="506" y="-14" width="366" height="226" filter="url(#grain40B)" class="grain-18fps" pointer-events="none"/>
+  <!-- ================= 02. LOCALISATION & HEURE ================= -->
+  <g clip-path="url(#clipTopR)">
+    <rect x="522" y="6" width="332" height="176" rx="14" fill="#0D0D0F"/>
+    <g class="mist-move-2">
+      <rect x="490" y="-30" width="400" height="240" fill="url(#powderMistB)"/>
     </g>
-    <rect x="522" y="6" width="332" height="186" rx="14" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3" class="card-border"/>
+    <rect x="522" y="6" width="332" height="176" rx="14" fill="url(#bentoPixel)"/>
+
+    <circle cx="546" cy="36" r="3.5" fill="#FAFAFA" class="pulse-status"/>
+    <text x="558" y="40" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#A1A1AA" letter-spacing="1.4">
+      02 · LOCALISATION
+    </text>
+
+    <text x="546" y="84" font-family="'Consolas', 'Courier New', monospace" font-size="22" font-weight="700" fill="#FAFAFA" letter-spacing="0.5">
+      GRAND-BASSAM, CI
+    </text>
+    <text id="clock-time" x="546" y="116" font-family="'Consolas', 'Courier New', monospace" font-size="16" font-weight="600" fill="#D4D4D8" letter-spacing="0.8">
+      00:07 GMT · Côte d'Ivoire
+    </text>
+
+    <rect x="546" y="136" width="276" height="28" rx="6" fill="#18181B" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="684" y="154" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#FAFAFA">
+      Stage · Alternance · Freelance
+    </text>
+
+    <rect x="516" y="-4" width="346" height="196" fill="url(#bentoScan)" class="scan-drift" pointer-events="none"/>
+    <rect x="506" y="-14" width="366" height="216" filter="url(#grain93B)" class="grain-30fps" pointer-events="none"/>
   </g>
+  <rect x="522" y="6" width="332" height="176" rx="14" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3"/>
 
-  <!-- ================= BOTTOM RIGHT CARD: 03. EN CE MOMENT ================= -->
-  <g class="card-group">
-    <g clip-path="url(#clipBotR)">
-      <rect x="522" y="204" width="332" height="240" rx="14" fill="#0D0D0F"/>
-      <g class="mist-move-1">
-        <rect x="490" y="170" width="400" height="300" fill="url(#powderMistA)"/>
-      </g>
-      <rect x="522" y="204" width="332" height="240" rx="14" fill="url(#bentoPixel)"/>
-
-      <text x="546" y="236" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#A1A1AA" letter-spacing="1.4">
-        // 03. EN CE MOMENT
-      </text>
-
-      <text x="546" y="274" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">
-        • Focus : Django &amp; solutions innovantes
-      </text>
-      <text x="556" y="294" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12" fill="#A1A1AA">
-        Résoudre des problèmes concrets par le code
-      </text>
-      <line x1="546" y1="310" x2="830" y2="310" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-
-      <text x="546" y="338" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">
-        • Projets : Design UI/UX &amp; interfaces web
-      </text>
-      <line x1="546" y1="354" x2="830" y2="354" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-
-      <text x="546" y="382" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">
-        • Objectif : Stage ou Alternance
-      </text>
-      <line x1="546" y1="398" x2="830" y2="398" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-
-      <text x="546" y="424" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" fill="#D4D4D8">
-        &gt; ouvert aux opportunités &amp; freelance
-      </text>
-
-      <rect x="516" y="196" width="346" height="258" fill="url(#bentoScan)" class="scan-drift" pointer-events="none"/>
-      <rect x="506" y="186" width="366" height="278" filter="url(#grain40B)" class="grain-18fps" pointer-events="none"/>
+  <!-- ================= 03. EN CE MOMENT ================= -->
+  <g clip-path="url(#clipBotR)">
+    <rect x="522" y="194" width="332" height="230" rx="14" fill="#0D0D0F"/>
+    <g class="mist-move-1">
+      <rect x="490" y="160" width="400" height="290" fill="url(#powderMistA)"/>
     </g>
-    <rect x="522" y="204" width="332" height="240" rx="14" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3" class="card-border"/>
+    <rect x="522" y="194" width="332" height="230" rx="14" fill="url(#bentoPixel)"/>
+
+    <text x="546" y="226" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#A1A1AA" letter-spacing="1.4">
+      03 · EN CE MOMENT
+    </text>
+
+    <text x="546" y="264" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">
+      • Focus : Django &amp; solutions innovantes
+    </text>
+    <text x="556" y="284" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12" fill="#A1A1AA">
+      Résoudre des problèmes concrets par le code
+    </text>
+    <line x1="546" y1="300" x2="830" y2="300" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+
+    <text x="546" y="328" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">
+      • Projets : Design UI/UX &amp; interfaces web
+    </text>
+    <line x1="546" y1="344" x2="830" y2="344" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+
+    <text x="546" y="372" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" font-weight="600" fill="#FAFAFA">
+      • Objectif : Stage ou Alternance
+    </text>
+    <line x1="546" y1="388" x2="830" y2="388" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+
+    <text x="546" y="410" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#D4D4D8">
+      Ouvert aux collaborations &amp; freelance
+    </text>
+
+    <rect x="516" y="186" width="346" height="248" fill="url(#bentoScan)" class="scan-drift" pointer-events="none"/>
+    <rect x="506" y="176" width="366" height="268" filter="url(#grain93B)" class="grain-30fps" pointer-events="none"/>
   </g>
+  <rect x="522" y="194" width="332" height="230" rx="14" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3"/>
 </svg>
