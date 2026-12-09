@@ -12,6 +12,36 @@ function truncate(str, max) {
   return str.length > max ? str.slice(0, max - 1) + "…" : str;
 }
 
+function formatMs(ms) {
+  const totalSec = Math.max(0, Math.floor((ms || 0) / 1000));
+  const m = Math.floor(totalSec / 60);
+  const s = totalSec % 60;
+  return `${m}:${s < 10 ? "0" : ""}${s}`;
+}
+
+function formatRelative(isoDate) {
+  if (!isoDate) return "";
+  const diffMin = Math.max(1, Math.floor((Date.now() - new Date(isoDate).getTime()) / 60000));
+  if (diffMin < 60) return `il y a ${diffMin}m`;
+  const diffH = Math.floor(diffMin / 60);
+  if (diffH < 24) return `il y a ${diffH}h`;
+  return `il y a ${Math.floor(diffH / 24)}j`;
+}
+
+async function fetchCoverB64(images) {
+  try {
+    if (!images?.length) return "";
+    const imgObj = images.length > 1 ? images[images.length - 1] : images[0];
+    if (!imgObj?.url) return "";
+    const r = await fetch(imgObj.url);
+    if (!r.ok) return "";
+    const buf = Buffer.from(await r.arrayBuffer());
+    return `data:image/jpeg;base64,${buf.toString("base64")}`;
+  } catch {
+    return "";
+  }
+}
+
 export default async function handler(req, res) {
   res.setHeader("Content-Type", "image/svg+xml; charset=utf-8");
   res.setHeader("Cache-Control", "no-cache, no-store, max-age=0, must-revalidate");
@@ -22,10 +52,15 @@ export default async function handler(req, res) {
   const clientSecret = process.env.SPOTIFY_CLIENT_SECRET;
   const refreshToken = process.env.SPOTIFY_REFRESH_TOKEN;
 
+  let isLive = false;
   let statusLabel = "DERNIÈRE ÉCOUTE";
   let title = "Spotify non configuré";
   let artists = "Ajoutez les variables sur Vercel";
-  let coverTag = "";
+  let mainCover = "";
+  let progressPct = 0;
+  let elapsedStr = "0:00";
+  let remainStr = "0:00";
+  let history = [];
 
   try {
     if (clientId && clientSecret && refreshToken) {
@@ -46,86 +81,154 @@ export default async function handler(req, res) {
       const accessToken = tokenData.access_token;
 
       if (accessToken) {
-        let trackItem = null;
+        const [nowRes, recentRes] = await Promise.all([
+          fetch("https://api.spotify.com/v1/me/player/currently-playing", {
+            headers: { Authorization: `Bearer ${accessToken}` },
+          }),
+          fetch("https://api.spotify.com/v1/me/player/recently-played?limit=4", {
+            headers: { Authorization: `Bearer ${accessToken}` },
+          }),
+        ]);
 
-        const nowRes = await fetch(
-          "https://api.spotify.com/v1/me/player/currently-playing",
-          { headers: { Authorization: `Bearer ${accessToken}` } }
-        );
-
+        let nowData = null;
         if (nowRes.status === 200) {
-          const nowData = await nowRes.json();
-          if (nowData && nowData.is_playing && nowData.item) {
-            statusLabel = "ÉCOUTE EN CE MOMENT";
-            trackItem = nowData.item;
-          }
+          nowData = await nowRes.json();
+        }
+        const recentData = recentRes.status === 200 ? await recentRes.json() : null;
+        const recentItems = recentData?.items || [];
+
+        let mainTrack = null;
+        let historySource = recentItems;
+
+        if (nowData && nowData.is_playing && nowData.item) {
+          isLive = true;
+          statusLabel = "À L'ÉCOUTE";
+          mainTrack = nowData.item;
+          const prog = nowData.progress_ms || 0;
+          const dur = mainTrack.duration_ms || 1;
+          progressPct = Math.min(100, Math.max(4, Math.round((prog / dur) * 100)));
+          elapsedStr = formatMs(prog);
+          remainStr = `-${formatMs(Math.max(0, dur - prog))}`;
+        } else if (recentItems.length) {
+          mainTrack = recentItems[0].track;
+          statusLabel = `DERNIÈRE ÉCOUTE · ${formatRelative(recentItems[0].played_at).toUpperCase()}`;
+          const dur = mainTrack.duration_ms || 0;
+          progressPct = 100;
+          elapsedStr = formatMs(dur);
+          remainStr = "0:00";
+          historySource = recentItems.slice(1);
         }
 
-        if (!trackItem) {
-          const recentRes = await fetch(
-            "https://api.spotify.com/v1/me/player/recently-played?limit=1",
-            { headers: { Authorization: `Bearer ${accessToken}` } }
-          );
-          if (recentRes.status === 200) {
-            const recentData = await recentRes.json();
-            if (recentData?.items?.length) {
-              trackItem = recentData.items[0].track;
-            }
-          }
-        }
+        if (mainTrack) {
+          title = truncate(mainTrack.name, 26);
+          artists = truncate((mainTrack.artists || []).map((a) => a.name).join(", "), 32);
 
-        if (trackItem) {
-          title = truncate(trackItem.name, 26);
-          artists = truncate(
-            (trackItem.artists || []).map((a) => a.name).join(", "),
-            30
-          );
-
-          const images = trackItem.album?.images || [];
-          const imgObj = images.length > 1 ? images[images.length - 1] : images[0];
-          if (imgObj?.url) {
-            const imgRes = await fetch(imgObj.url);
-            const buf = Buffer.from(await imgRes.arrayBuffer());
-            const b64 = buf.toString("base64");
-            coverTag = `<image x="14" y="14" width="68" height="68" href="data:image/jpeg;base64,${b64}" preserveAspectRatio="xMidYMid slice"/>`;
-          }
+          const histSlice = historySource.slice(0, 2);
+          const [mCover, ...hCovers] = await Promise.all([
+            fetchCoverB64(mainTrack.album?.images),
+            ...histSlice.map((it) => fetchCoverB64(it.track?.album?.images)),
+          ]);
+          mainCover = mCover;
+          history = histSlice.map((it, idx) => ({
+            name: truncate(it.track?.name || "", 24),
+            artist: truncate((it.track?.artists || []).map((a) => a.name).join(", "), 26),
+            ago: formatRelative(it.played_at),
+            cover: hCovers[idx] || "",
+          }));
         }
       }
     }
-  } catch (err) {
+  } catch {
     statusLabel = "SPOTIFY";
     title = "Erreur de chargement";
     artists = "Réessayez dans un instant";
   }
 
-  const svg = `<svg width="380" height="96" viewBox="0 0 380 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  const accent = isLive ? "#FA243C" : "#A1A1AA";
+  const barWidth = Math.round((302 * progressPct) / 100);
+
+  const coverNode = mainCover
+    ? `<image x="20" y="20" width="76" height="76" href="${mainCover}" preserveAspectRatio="xMidYMid slice"/>`
+    : `<rect x="20" y="20" width="76" height="76" fill="#2C2C2E"/>`;
+
+  const eqHtml = isLive
+    ? `<g transform="translate(396, 22)">
+        <rect x="0" y="2" width="3" height="12" rx="1.5" fill="#FA243C" style="transform-origin:1.5px 14px" class="eq1"/>
+        <rect x="6" y="0" width="3" height="14" rx="1.5" fill="#FA243C" style="transform-origin:7.5px 14px" class="eq2"/>
+        <rect x="12" y="4" width="3" height="10" rx="1.5" fill="#FA243C" style="transform-origin:13.5px 14px" class="eq3"/>
+      </g>`
+    : "";
+
+  const histRows = history
+    .map((h, i) => {
+      const y = 46 + i * 44;
+      const img = h.cover
+        ? `<image x="454" y="${y}" width="34" height="34" href="${h.cover}" preserveAspectRatio="xMidYMid slice"/>`
+        : `<rect x="454" y="${y}" width="34" height="34" fill="#2C2C2E"/>`;
+      const divider =
+        i === 0
+          ? `<line x1="454" y1="${y + 39}" x2="836" y2="${y + 39}" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>`
+          : "";
+      return `<g>
+        <clipPath id="hc${i}"><rect x="454" y="${y}" width="34" height="34" rx="7"/></clipPath>
+        <g clip-path="url(#hc${i})">${img}</g>
+        <text x="500" y="${y + 14}" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#F4F4F5">${escapeXml(h.name)}</text>
+        <text x="500" y="${y + 30}" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="11" fill="#8E8E93">${escapeXml(h.artist)}</text>
+        <text x="836" y="${y + 21}" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="11" fill="#71717A">${escapeXml(h.ago)}</text>
+        ${divider}
+      </g>`;
+    })
+    .join("\n");
+
+  const svg = `<svg width="860" height="140" viewBox="0 0 860 140" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <clipPath id="coverClip">
-      <rect x="14" y="14" width="68" height="68" rx="8"/>
-    </clipPath>
+    <clipPath id="cardClip"><rect x="1" y="1" width="858" height="138" rx="18"/></clipPath>
+    <clipPath id="mainCoverClip"><rect x="20" y="20" width="76" height="76" rx="12"/></clipPath>
+    <radialGradient id="appleGlow" cx="10%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="${accent}" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1C1C1E" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <style>
-    .eq1 { animation: eq 0.9s ease-in-out infinite; transform-origin: bottom; }
-    .eq2 { animation: eq 0.7s ease-in-out 0.2s infinite; transform-origin: bottom; }
-    .eq3 { animation: eq 1.1s ease-in-out 0.4s infinite; transform-origin: bottom; }
-    .eq4 { animation: eq 0.8s ease-in-out 0.1s infinite; transform-origin: bottom; }
+    .pulse { animation: pulseA 1.5s ease-in-out infinite; }
+    .eq1 { animation: eq 0.85s ease-in-out infinite; }
+    .eq2 { animation: eq 0.65s ease-in-out 0.2s infinite; }
+    .eq3 { animation: eq 1.05s ease-in-out 0.4s infinite; }
+    @keyframes pulseA { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
     @keyframes eq { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
   </style>
-  <rect x="1" y="1" width="378" height="94" rx="12" fill="#0D0D0F" stroke="#3F3F46" stroke-width="1.2"/>
-  <g clip-path="url(#coverClip)">
-    <rect x="14" y="14" width="68" height="68" rx="8" fill="#18181B"/>
-    ${coverTag}
+
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="858" height="138" rx="18" fill="#1C1C1E"/>
+    <rect x="1" y="1" width="858" height="138" rx="18" fill="url(#appleGlow)"/>
+
+    <!-- Left: Apple Music Now Playing -->
+    <g clip-path="url(#mainCoverClip)">${coverNode}</g>
+    <rect x="20" y="20" width="76" height="76" rx="12" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+
+    <circle cx="115" cy="30" r="3" fill="${accent}" class="${isLive ? "pulse" : ""}"/>
+    <text x="125" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="${accent}" letter-spacing="0.8">${escapeXml(statusLabel)}</text>
+    ${eqHtml}
+
+    <text x="112" y="60" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">${escapeXml(title)}</text>
+    <text x="112" y="82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="13" fill="#A1A1AA">${escapeXml(artists)}</text>
+
+    <!-- Scrubber -->
+    <text x="20" y="121" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="10.5" fill="#71717A">${escapeXml(elapsedStr)}</text>
+    <rect x="54" y="115" width="302" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.14"/>
+    <rect x="54" y="115" width="${barWidth}" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.88"/>
+    <circle cx="${54 + barWidth}" cy="117" r="4" fill="#FFFFFF"/>
+    <text x="412" y="121" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="10.5" fill="#71717A">${escapeXml(remainStr)}</text>
+
+    <!-- Divider -->
+    <line x1="434" y1="20" x2="434" y2="120" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+
+    <!-- Right: Timeline Écoutés récemment -->
+    <text x="454" y="32" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#71717A" letter-spacing="0.9">ÉCOUTÉS RÉCEMMENT</text>
+    ${histRows || `<text x="454" y="76" font-family="-apple-system, sans-serif" font-size="12" fill="#71717A">Aucun historique récent</text>`}
   </g>
-  <circle cx="100" cy="26" r="3" fill="#FAFAFA"/>
-  <text x="110" y="30" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" font-weight="600" fill="#A1A1AA" letter-spacing="0.8">${escapeXml(statusLabel)}</text>
-  <text x="96" y="53" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5" font-weight="700" fill="#FAFAFA">${escapeXml(title)}</text>
-  <text x="96" y="73" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5" fill="#A1A1AA">${escapeXml(artists)}</text>
-  <g transform="translate(334, 48)">
-    <rect x="0" y="0" width="3.5" height="18" rx="1.75" fill="#E4E4E7" style="transform-origin: 1.75px 18px;" class="eq1"/>
-    <rect x="7" y="0" width="3.5" height="24" rx="1.75" fill="#FAFAFA" style="transform-origin: 8.75px 24px;" class="eq2"/>
-    <rect x="14" y="0" width="3.5" height="14" rx="1.75" fill="#A1A1AA" style="transform-origin: 15.75px 14px;" class="eq3"/>
-    <rect x="21" y="0" width="3.5" height="20" rx="1.75" fill="#E4E4E7" style="transform-origin: 22.75px 20px;" class="eq4"/>
-  </g>
+
+  <rect x="1" y="1" width="858" height="138" rx="18" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
 </svg>`;
 
   res.status(200).send(svg);

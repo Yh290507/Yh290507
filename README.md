@@ -14,16 +14,13 @@
 
   <br/>
 
-  <!-- 07. SPOTIFY : ÉCOUTE EN CE MOMENT / DERNIÈRE ÉCOUTE (Temps réel Vercel) -->
-  <p>
-    <sub><code>07 · SPOTIFY</code></sub>
-  </p>
+  <!-- 07. SPOTIFY : APPLE MUSIC FULL-WIDTH COMPACT (Temps réel Vercel) -->
   <p>
     <a href="https://open.spotify.com/user/31ptwpvc6oszh5qlbbwx6qcjag2i">
       <img
         src="https://yh290507.vercel.app/api/spotify"
         alt="Spotify"
-        width="380"
+        width="100%"
       />
     </a>
   </p>
