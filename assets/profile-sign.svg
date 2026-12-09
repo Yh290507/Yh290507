@@ -1,70 +1,23 @@
-<svg width="860" height="84" viewBox="0 0 860 84" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <pattern id="signPixel" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="2" height="2" fill="#FFFFFF" fill-opacity="0.035"/>
-      <rect x="3" y="3" width="2" height="2" fill="#FFFFFF" fill-opacity="0.02"/>
-    </pattern>
-    <pattern id="signScan" x="0" y="0" width="4" height="3" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#000000" fill-opacity="0.70"/>
-      <rect y="1" width="4" height="1" fill="#FFFFFF" fill-opacity="0.06"/>
-    </pattern>
-    <filter id="grain40S" x="-10%" y="-10%" width="120%" height="120%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="29" stitchTiles="stitch"/>
-      <feColorMatrix type="saturate" values="0"/>
-      <feComponentTransfer>
-        <feFuncA type="linear" slope="0.93"/>
-      </feComponentTransfer>
-    </filter>
-    <clipPath id="signClip"><rect x="6" y="6" width="848" height="72" rx="14"/></clipPath>
-  </defs>
-
+<svg width="860" height="72" viewBox="0 0 860 72" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .pulse-sign { animation: pulseSign 1.2s ease-in-out infinite; }
-    .grain-18fps { animation: grainJitter 0.3s steps(9, end) infinite; mix-blend-mode: soft-light; }
-    .scan-drift { animation: scanDrift 3.4s linear infinite; }
-    @keyframes pulseSign { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
-    @keyframes grainJitter {
-      0% { transform: translate(0px, 0px); }
-      11% { transform: translate(-8px, 5px); }
-      22% { transform: translate(6px, -7px); }
-      33% { transform: translate(-5px, -4px); }
-      44% { transform: translate(9px, 4px); }
-      55% { transform: translate(-4px, 8px); }
-      66% { transform: translate(7px, -3px); }
-      77% { transform: translate(-9px, -6px); }
-      88% { transform: translate(4px, 7px); }
-      100% { transform: translate(0px, 0px); }
-    }
-    @keyframes scanDrift { 0% { transform: translateY(0px); } 100% { transform: translateY(4px); } }
+    .pulse-sign { animation: pulseSign 1.5s ease-in-out infinite; }
+    @keyframes pulseSign { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
   </style>
-
-  <rect width="860" height="84" rx="18" fill="#08080A"/>
-
-  <g clip-path="url(#signClip)">
-    <rect x="6" y="6" width="848" height="72" rx="14" fill="#0D0D0F"/>
-    <rect x="6" y="6" width="848" height="72" rx="14" fill="url(#signPixel)"/>
-
-    <text x="30" y="34" font-family="'Consolas', 'Courier New', monospace" font-size="11" font-weight="600" fill="#A1A1AA" letter-spacing="1.4">
-      08 · STATISTIQUES &amp; LANGAGES
+  <rect x="4" y="4" width="852" height="64" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
+  <text x="28" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#818CF8" letter-spacing="1.2">
+    STATISTIQUES &amp; LANGAGES
+  </text>
+  <text x="28" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#94A3B8">
+    Activité GitHub et langages les plus utilisés — Yh290507
+  </text>
+  <g transform="translate(662, 16)">
+    <rect width="170" height="40" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <circle cx="18" cy="20" r="3.5" fill="#34D399" class="pulse-sign"/>
+    <text x="32" y="24" font-family="'Consolas', monospace" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">
+      Yh290507
     </text>
-    <text x="30" y="58" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13.5" fill="#D4D4D8">
-      Statistiques GitHub &amp; langages dominants — Yh290507
+    <text x="156" y="24" text-anchor="end" font-family="'Consolas', monospace" font-size="10.5" fill="#64748B">
+      ©26
     </text>
-
-    <g transform="translate(650, 20)">
-      <rect width="180" height="44" rx="10" fill="#151518" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.2"/>
-      <circle cx="20" cy="22" r="3.5" fill="#FAFAFA" class="pulse-sign"/>
-      <text x="34" y="26" font-family="'Consolas', 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#FAFAFA" letter-spacing="1.2">
-        Yh290507
-      </text>
-      <text x="164" y="26" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#8E8E93">
-        ©26
-      </text>
-    </g>
-
-    <rect x="-10" y="-4" width="880" height="94" fill="url(#signScan)" class="scan-drift" pointer-events="none"/>
-    <rect x="-16" y="-16" width="892" height="116" filter="url(#grain40S)" class="grain-18fps" pointer-events="none"/>
   </g>
-
-  <rect x="6" y="6" width="848" height="72" rx="14" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3"/>
 </svg>

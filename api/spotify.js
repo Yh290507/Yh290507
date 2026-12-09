@@ -31,7 +31,8 @@ function formatRelative(isoDate) {
 async function fetchCoverB64(images) {
   try {
     if (!images?.length) return "";
-    const imgObj = images.length > 1 ? images[images.length - 1] : images[0];
+    // Use 300x300 medium-high resolution cover (index 1) or largest (index 0) for crisp rendering
+    const imgObj = images[1] || images[0];
     if (!imgObj?.url) return "";
     const r = await fetch(imgObj.url);
     if (!r.ok) return "";

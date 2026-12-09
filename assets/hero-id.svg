@@ -1,122 +1,112 @@
 <svg width="860" height="250" viewBox="0 0 860 250" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="powderMist1" cx="20%" cy="30%" r="55%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    <radialGradient id="pepGlow1" cx="12%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="heroDots" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
-      <rect x="0" y="0" width="2" height="2" fill="#FFFFFF" fill-opacity="0.03"/>
-      <rect x="3" y="3" width="2" height="2" fill="#FFFFFF" fill-opacity="0.015"/>
-    </pattern>
-    <pattern id="heroScan" x="0" y="0" width="4" height="3" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" fill="#000000" fill-opacity="0.70"/>
-      <rect y="1" width="4" height="1" fill="#FFFFFF" fill-opacity="0.05"/>
-    </pattern>
-    <filter id="grain93" x="-10%" y="-10%" width="120%" height="120%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7" stitchTiles="stitch"/>
-      <feColorMatrix type="saturate" values="0"/>
-      <feComponentTransfer>
-        <feFuncA type="linear" slope="0.93"/>
-      </feComponentTransfer>
-    </filter>
+    <radialGradient id="pepGlow2" cx="88%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
     <clipPath id="heroClip"><rect x="2" y="2" width="856" height="246" rx="16"/></clipPath>
-    <clipPath id="scopeClip"><rect x="12" y="24" width="198" height="108" rx="6"/></clipPath>
   </defs>
 
   <style>
-    .pulse-dot { animation: pulseDot 1.4s ease-in-out infinite; }
-    .sine-primary { animation: sineSlide1 2.4s linear infinite; }
-    .sine-secondary { animation: sineSlide2 3.3s linear infinite; }
-    .mist-drift { animation: mistDrift 7s ease-in-out infinite alternate; }
-    .grain-30fps { animation: grainJitter 0.3s steps(9, end) infinite; mix-blend-mode: soft-light; }
-    .scan-drift { animation: scanDrift 3.4s linear infinite; }
-
-    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
-    @keyframes sineSlide1 { 0% { transform: translateX(0px); } 100% { transform: translateX(-100px); } }
-    @keyframes sineSlide2 { 0% { transform: translateX(-100px); } 100% { transform: translateX(0px); } }
-    @keyframes mistDrift { 0% { transform: translate(-18px, -10px); } 100% { transform: translate(22px, 12px); } }
-    @keyframes grainJitter {
-      0% { transform: translate(0px, 0px); }
-      11% { transform: translate(-8px, 5px); }
-      22% { transform: translate(6px, -7px); }
-      33% { transform: translate(-5px, -4px); }
-      44% { transform: translate(9px, 4px); }
-      55% { transform: translate(-4px, 8px); }
-      66% { transform: translate(7px, -3px); }
-      77% { transform: translate(-9px, -6px); }
-      88% { transform: translate(4px, 7px); }
-      100% { transform: translate(0px, 0px); }
-    }
-    @keyframes scanDrift { 0% { transform: translateY(0px); } 100% { transform: translateY(4px); } }
+    .pulse-dot { animation: pulseDot 1.5s ease-in-out infinite; }
+    .blink-ide { animation: blinkIde 0.9s step-end infinite; }
+    .glow-drift { animation: glowDrift 7s ease-in-out infinite alternate; }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes blinkIde { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes glowDrift { 0% { transform: translate(-15px, -10px); } 100% { transform: translate(15px, 10px); } }
   </style>
 
   <g clip-path="url(#heroClip)">
-    <rect x="2" y="2" width="856" height="246" rx="16" fill="#0B0B0D"/>
-    <g class="mist-drift">
-      <rect x="-40" y="-40" width="940" height="330" fill="url(#powderMist1)"/>
+    <rect x="2" y="2" width="856" height="246" rx="16" fill="#0D1117"/>
+    <g class="glow-drift">
+      <rect x="-30" y="-30" width="920" height="310" fill="url(#pepGlow1)"/>
+      <rect x="-30" y="-30" width="920" height="310" fill="url(#pepGlow2)"/>
     </g>
-    <rect x="2" y="2" width="856" height="246" rx="16" fill="url(#heroDots)"/>
 
-    <!-- Clean Status Top Right -->
-    <circle cx="722" cy="30" r="3" fill="#FAFAFA" class="pulse-dot"/>
-    <text x="732" y="34" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#D4D4D8" letter-spacing="1.2">
+    <!-- Status Pill Top Left -->
+    <rect x="38" y="28" width="128" height="24" rx="12" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="54" cy="40" r="3.5" fill="#34D399" class="pulse-dot"/>
+    <text x="66" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#34D399" letter-spacing="0.5">
       DISPONIBLE
     </text>
 
     <!-- Monogram & Name -->
-    <rect x="38" y="36" width="38" height="38" rx="8" fill="#FAFAFA"/>
-    <text x="57" y="60" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="15" font-weight="700" fill="#0B0B0D">
-      YH
-    </text>
-    <text x="90" y="53" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="15" font-weight="600" fill="#FAFAFA">
-      Sihouli Jean Horeb
-    </text>
-    <text x="90" y="71" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" fill="#A1A1AA">
-      @Yh290507 · L2 Génie Logiciel (IIT Grand-Bassam)
+    <text x="38" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">
+      Sihouli Jean Horeb <tspan fill="#64748B" font-weight="400">@Yh290507</tspan>
     </text>
 
-    <!-- Main Clean Title -->
-    <text x="38" y="130" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="38" font-weight="700" fill="#FAFAFA" letter-spacing="-0.6">
-      Développeur Full-Stack &amp; UI/UX
+    <!-- Main Vibrant Title -->
+    <text x="38" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="800" fill="#FFFFFF" letter-spacing="-0.6">
+      Développeur Full-Stack
+    </text>
+    <text x="38" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700" fill="url(#accentGrad)">
+      &amp; UI/UX Designer
     </text>
 
-    <!-- Clean Motto -->
-    <text x="38" y="166" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" fill="#D4D4D8">
-      Dans la perfection et le design — transformer les idées
+    <!-- Motto -->
+    <text x="38" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" fill="#94A3B8">
+      Dans la perfection et le design — des idées transformées en interfaces rapides et soignées.
     </text>
-    <text x="38" y="188" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14" fill="#A1A1AA">
-      en interfaces web fonctionnelles et très esthétiques.
-    </text>
-
-    <line x1="38" y1="212" x2="550" y2="212" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-    <text x="38" y="232" font-family="'Consolas', 'Courier New', monospace" font-size="11" fill="#8E8E93">
-      Grand-Bassam, Côte d'Ivoire
+    <text x="38" y="224" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" fill="#64748B">
+      L2 Génie Logiciel · IIT Grand-Bassam, Côte d'Ivoire
     </text>
 
-    <!-- Right Clean Oscilloscope Module -->
-    <g transform="translate(600, 54)">
-      <rect width="222" height="156" rx="12" fill="#121215" stroke="#D4D4D8" stroke-opacity="0.35" stroke-width="1"/>
-      <line x1="16" y1="52" x2="206" y2="52" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
-      <line x1="16" y1="80" x2="206" y2="80" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
-      <line x1="16" y1="108" x2="206" y2="108" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
-      <line x1="74" y1="24" x2="74" y2="132" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
-      <line x1="148" y1="24" x2="148" y2="132" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    <!-- Right: IDE Code Terminal -->
+    <g transform="translate(534, 24)">
+      <rect width="296" height="202" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+      <!-- IDE Titlebar -->
+      <path d="M0 12 C0 5.373 5.373 0 12 0 H284 C290.627 0 296 5.373 296 12 V30 H0 V12 Z" fill="#1C2128"/>
+      <line x1="0" y1="30" x2="296" y2="30" stroke="#30363D" stroke-width="1"/>
+      <circle cx="16" cy="15" r="4.5" fill="#FF5F56"/>
+      <circle cx="30" cy="15" r="4.5" fill="#FFBD2E"/>
+      <circle cx="44" cy="15" r="4.5" fill="#27C93F"/>
+      <text x="155" y="19" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="10.5" fill="#8B949E">
+        profile.py — VS Code
+      </text>
 
-      <g clip-path="url(#scopeClip)">
-        <g class="sine-primary">
-          <path d="M 0 80 C 25 36, 25 36, 50 80 C 75 124, 75 124, 100 80 C 125 36, 125 36, 150 80 C 175 124, 175 124, 200 80 C 225 36, 225 36, 250 80 C 275 124, 275 124, 300 80"
-                stroke="#FAFAFA" stroke-opacity="0.92" stroke-width="1.8" fill="none"/>
-        </g>
-        <g class="sine-secondary">
-          <path d="M 0 80 C 25 52, 25 52, 50 80 C 75 108, 75 108, 100 80 C 125 52, 125 52, 150 80 C 175 108, 175 108, 200 80 C 225 52, 225 52, 250 80 C 275 108, 275 108, 300 80"
-                stroke="#71717A" stroke-opacity="0.65" stroke-width="1.2" fill="none"/>
-        </g>
-      </g>
+      <!-- Line Numbers -->
+      <text x="16" y="54" font-family="'Consolas', monospace" font-size="11" fill="#484F58">1</text>
+      <text x="16" y="74" font-family="'Consolas', monospace" font-size="11" fill="#484F58">2</text>
+      <text x="16" y="94" font-family="'Consolas', monospace" font-size="11" fill="#484F58">3</text>
+      <text x="16" y="114" font-family="'Consolas', monospace" font-size="11" fill="#484F58">4</text>
+      <text x="16" y="134" font-family="'Consolas', monospace" font-size="11" fill="#484F58">5</text>
+      <text x="16" y="154" font-family="'Consolas', monospace" font-size="11" fill="#484F58">6</text>
+      <text x="16" y="174" font-family="'Consolas', monospace" font-size="11" fill="#484F58">7</text>
+
+      <!-- Syntax-Highlighted Code -->
+      <text x="34" y="54" font-family="'Consolas', 'Courier New', monospace" font-size="11.5">
+        <tspan fill="#FF7B72">class </tspan><tspan fill="#D2A8FF">Developer</tspan><tspan fill="#E6EDF3">:</tspan>
+      </text>
+      <text x="48" y="74" font-family="'Consolas', 'Courier New', monospace" font-size="11.5">
+        <tspan fill="#79C0FF">name </tspan><tspan fill="#E6EDF3">= </tspan><tspan fill="#A5D6FF">"Yh290507"</tspan>
+      </text>
+      <text x="48" y="94" font-family="'Consolas', 'Courier New', monospace" font-size="11.5">
+        <tspan fill="#79C0FF">focus </tspan><tspan fill="#E6EDF3">= [</tspan><tspan fill="#A5D6FF">"Django"</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#A5D6FF">"UI/UX"</tspan><tspan fill="#E6EDF3">]</tspan>
+      </text>
+      <text x="48" y="114" font-family="'Consolas', 'Courier New', monospace" font-size="11.5">
+        <tspan fill="#79C0FF">goal </tspan><tspan fill="#E6EDF3">= </tspan><tspan fill="#A5D6FF">"Data Engineering"</tspan>
+      </text>
+      <text x="48" y="134" font-family="'Consolas', 'Courier New', monospace" font-size="11.5">
+        <tspan fill="#79C0FF">status </tspan><tspan fill="#E6EDF3">= </tspan><tspan fill="#7EE787">"Open to Stage"</tspan>
+      </text>
+      <text x="34" y="154" font-family="'Consolas', 'Courier New', monospace" font-size="11.5">
+        <tspan fill="#8B949E"># > python manage.py runserver</tspan>
+      </text>
+      <text x="34" y="174" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" fill="#7EE787">
+        $&gt; ready_to_build
+      </text>
+      <rect x="162" y="164" width="6.5" height="12" fill="#38BDF8" class="blink-ide"/>
     </g>
-
-    <rect x="-10" y="-10" width="880" height="270" fill="url(#heroScan)" class="scan-drift" pointer-events="none"/>
-    <rect x="-20" y="-20" width="900" height="290" filter="url(#grain93)" class="grain-30fps" pointer-events="none"/>
   </g>
 
-  <rect x="2" y="2" width="856" height="246" rx="16" stroke="#D4D4D8" stroke-opacity="0.45" stroke-width="1.3"/>
+  <rect x="2" y="2" width="856" height="246" rx="16" stroke="#30363D" stroke-width="1.3"/>
 </svg>
