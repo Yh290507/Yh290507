@@ -2,142 +2,139 @@
   <defs>
     <clipPath id="marqueeClipCompact"><rect x="454" y="54" width="382" height="136" rx="8"/></clipPath>
     <linearGradient id="fadeL" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0D1117" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#09090B" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="fadeR" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="1"/>
+      <stop offset="0%" stop-color="#09090B" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="1"/>
     </linearGradient>
 
     <g id="stackCompact">
       <g transform="translate(0,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1"/>
-        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#60A5FA">PY</text>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#FAFAFA">PY</text>
       </g>
       <g transform="translate(58,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-        <circle cx="23" cy="20" r="2.2" fill="#38BDF8"/>
-        <ellipse cx="23" cy="20" rx="11" ry="4.5" stroke="#38BDF8" stroke-width="1.1" fill="none"/>
-        <ellipse cx="23" cy="20" rx="11" ry="4.5" stroke="#38BDF8" stroke-width="1.1" fill="none" transform="rotate(60 23 20)"/>
-        <ellipse cx="23" cy="20" rx="11" ry="4.5" stroke="#38BDF8" stroke-width="1.1" fill="none" transform="rotate(120 23 20)"/>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <circle cx="23" cy="20" r="2.2" fill="#FAFAFA"/>
+        <ellipse cx="23" cy="20" rx="11" ry="4.5" stroke="#D4D4D8" stroke-width="1.1" fill="none"/>
+        <ellipse cx="23" cy="20" rx="11" ry="4.5" stroke="#D4D4D8" stroke-width="1.1" fill="none" transform="rotate(60 23 20)"/>
+        <ellipse cx="23" cy="20" rx="11" ry="4.5" stroke="#D4D4D8" stroke-width="1.1" fill="none" transform="rotate(120 23 20)"/>
       </g>
       <g transform="translate(116,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-        <circle cx="23" cy="20" r="10" stroke="#FFFFFF" stroke-width="1.1" fill="#0D1117"/>
-        <path d="M19 25 V15 L28 26" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-        <line x1="27" y1="15" x2="27" y2="21" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <circle cx="23" cy="20" r="10" stroke="#FAFAFA" stroke-width="1.1" fill="#09090B"/>
+        <path d="M19 25 V15 L28 26" stroke="#FAFAFA" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="27" y1="15" x2="27" y2="21" stroke="#FAFAFA" stroke-width="1.2" stroke-linecap="round"/>
       </g>
       <g transform="translate(174,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
-        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12.5" font-weight="700" fill="#C084FC">C#</text>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12.5" font-weight="700" fill="#FAFAFA">C#</text>
       </g>
       <g transform="translate(232,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
-        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#34D399">dj</text>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#D4D4D8">dj</text>
       </g>
       <g transform="translate(290,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#F97316" stroke-opacity="0.45" stroke-width="1"/>
-        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="11.5" font-weight="700" fill="#FB923C">H5</text>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="11.5" font-weight="700" fill="#FAFAFA">H5</text>
       </g>
       <g transform="translate(348,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1"/>
-        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="11.5" font-weight="700" fill="#60A5FA">C3</text>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="11.5" font-weight="700" fill="#D4D4D8">C3</text>
       </g>
       <g transform="translate(406,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#EAB308" stroke-opacity="0.45" stroke-width="1"/>
-        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#FACC15">JS</text>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <text x="23" y="25" text-anchor="middle" font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#FAFAFA">JS</text>
       </g>
     </g>
 
     <g id="toolsCompact">
       <g transform="translate(0,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-        <path d="M15 15 L27 26 L31 24 V14 L27 12 L15 23" stroke="#38BDF8" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
-        <path d="M27 12 V26" stroke="#38BDF8" stroke-width="1.2"/>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <path d="M15 15 L27 26 L31 24 V14 L27 12 L15 23" stroke="#D4D4D8" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+        <path d="M27 12 V26" stroke="#FAFAFA" stroke-width="1.2"/>
       </g>
       <g transform="translate(58,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#F97316" stroke-opacity="0.45" stroke-width="1"/>
-        <circle cx="19" cy="14" r="2.5" stroke="#FB923C" stroke-width="1.2"/>
-        <circle cx="19" cy="26" r="2.5" stroke="#FB923C" stroke-width="1.2"/>
-        <circle cx="28" cy="18" r="2.5" stroke="#FB923C" stroke-width="1.2"/>
-        <line x1="19" y1="16.5" x2="19" y2="23.5" stroke="#FB923C" stroke-width="1.2"/>
-        <path d="M19 23.5 C19 20.5 28 21 28 20.5" stroke="#FB923C" stroke-width="1.2" fill="none"/>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <circle cx="19" cy="14" r="2.5" stroke="#FAFAFA" stroke-width="1.2"/>
+        <circle cx="19" cy="26" r="2.5" stroke="#A1A1AA" stroke-width="1.2"/>
+        <circle cx="28" cy="18" r="2.5" stroke="#D4D4D8" stroke-width="1.2"/>
+        <line x1="19" y1="16.5" x2="19" y2="23.5" stroke="#A1A1AA" stroke-width="1.2"/>
+        <path d="M19 23.5 C19 20.5 28 21 28 20.5" stroke="#FAFAFA" stroke-width="1.2" fill="none"/>
       </g>
       <g transform="translate(116,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-        <circle cx="23" cy="20" r="9.5" stroke="#E2E8F0" stroke-width="1.1"/>
-        <path d="M19.5 28 V24.5 C17.5 24.8 17 23.5 16.5 23 M26.5 28 V24.5 C26.5 23.5 26 23 25.5 22.5 C28 22.2 29.5 21 29.5 18.2 C29.5 17.2 29 16.4 28.5 15.8 C28.8 15.1 28.8 14 28.3 13.2 C28.3 13.2 27.5 13 25.8 14.1 C24.5 13.8 23.1 13.8 21.8 14.1 C20.1 13 19.3 13.2 19.3 13.2 C18.8 14 18.8 15.1 19.1 15.8 C18.5 16.4 18.1 17.2 18.1 18.2 C18.1 21 19.6 22.2 22.1 22.5" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" fill="none"/>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <circle cx="23" cy="20" r="9.5" stroke="#D4D4D8" stroke-width="1.1"/>
+        <path d="M19.5 28 V24.5 C17.5 24.8 17 23.5 16.5 23 M26.5 28 V24.5 C26.5 23.5 26 23 25.5 22.5 C28 22.2 29.5 21 29.5 18.2 C29.5 17.2 29 16.4 28.5 15.8 C28.8 15.1 28.8 14 28.3 13.2 C28.3 13.2 27.5 13 25.8 14.1 C24.5 13.8 23.1 13.8 21.8 14.1 C20.1 13 19.3 13.2 19.3 13.2 C18.8 14 18.8 15.1 19.1 15.8 C18.5 16.4 18.1 17.2 18.1 18.2 C18.1 21 19.6 22.2 22.1 22.5" stroke="#FAFAFA" stroke-width="1" stroke-linecap="round" fill="none"/>
       </g>
       <g transform="translate(174,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1"/>
-        <path d="M23 11 L25.5 17.5 L32 20 L25.5 22.5 L23 29 L20.5 22.5 L14 20 L20.5 17.5 Z" stroke="#818CF8" stroke-width="1.1" fill="#818CF8" fill-opacity="0.18"/>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <path d="M23 11 L25.5 17.5 L32 20 L25.5 22.5 L23 29 L20.5 22.5 L14 20 L20.5 17.5 Z" stroke="#FAFAFA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.10"/>
       </g>
       <g transform="translate(232,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-        <path d="M15 15 L27 26 L31 24 V14 L27 12 L15 23" stroke="#38BDF8" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
-        <path d="M27 12 V26" stroke="#38BDF8" stroke-width="1.2"/>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <path d="M15 15 L27 26 L31 24 V14 L27 12 L15 23" stroke="#D4D4D8" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+        <path d="M27 12 V26" stroke="#FAFAFA" stroke-width="1.2"/>
       </g>
       <g transform="translate(290,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#F97316" stroke-opacity="0.45" stroke-width="1"/>
-        <circle cx="19" cy="14" r="2.5" stroke="#FB923C" stroke-width="1.2"/>
-        <circle cx="19" cy="26" r="2.5" stroke="#FB923C" stroke-width="1.2"/>
-        <circle cx="28" cy="18" r="2.5" stroke="#FB923C" stroke-width="1.2"/>
-        <line x1="19" y1="16.5" x2="19" y2="23.5" stroke="#FB923C" stroke-width="1.2"/>
-        <path d="M19 23.5 C19 20.5 28 21 28 20.5" stroke="#FB923C" stroke-width="1.2" fill="none"/>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <circle cx="19" cy="14" r="2.5" stroke="#FAFAFA" stroke-width="1.2"/>
+        <circle cx="19" cy="26" r="2.5" stroke="#A1A1AA" stroke-width="1.2"/>
+        <circle cx="28" cy="18" r="2.5" stroke="#D4D4D8" stroke-width="1.2"/>
+        <line x1="19" y1="16.5" x2="19" y2="23.5" stroke="#A1A1AA" stroke-width="1.2"/>
+        <path d="M19 23.5 C19 20.5 28 21 28 20.5" stroke="#FAFAFA" stroke-width="1.2" fill="none"/>
       </g>
       <g transform="translate(348,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-        <circle cx="23" cy="20" r="9.5" stroke="#E2E8F0" stroke-width="1.1"/>
-        <path d="M19.5 28 V24.5 C17.5 24.8 17 23.5 16.5 23 M26.5 28 V24.5 C26.5 23.5 26 23 25.5 22.5 C28 22.2 29.5 21 29.5 18.2 C29.5 17.2 29 16.4 28.5 15.8 C28.8 15.1 28.8 14 28.3 13.2 C28.3 13.2 27.5 13 25.8 14.1 C24.5 13.8 23.1 13.8 21.8 14.1 C20.1 13 19.3 13.2 19.3 13.2 C18.8 14 18.8 15.1 19.1 15.8 C18.5 16.4 18.1 17.2 18.1 18.2 C18.1 21 19.6 22.2 22.1 22.5" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" fill="none"/>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <circle cx="23" cy="20" r="9.5" stroke="#D4D4D8" stroke-width="1.1"/>
+        <path d="M19.5 28 V24.5 C17.5 24.8 17 23.5 16.5 23 M26.5 28 V24.5 C26.5 23.5 26 23 25.5 22.5 C28 22.2 29.5 21 29.5 18.2 C29.5 17.2 29 16.4 28.5 15.8 C28.8 15.1 28.8 14 28.3 13.2 C28.3 13.2 27.5 13 25.8 14.1 C24.5 13.8 23.1 13.8 21.8 14.1 C20.1 13 19.3 13.2 19.3 13.2 C18.8 14 18.8 15.1 19.1 15.8 C18.5 16.4 18.1 17.2 18.1 18.2 C18.1 21 19.6 22.2 22.1 22.5" stroke="#FAFAFA" stroke-width="1" stroke-linecap="round" fill="none"/>
       </g>
       <g transform="translate(406,0)">
-        <rect width="46" height="40" rx="8" fill="#161B22" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1"/>
-        <path d="M23 11 L25.5 17.5 L32 20 L25.5 22.5 L23 29 L20.5 22.5 L14 20 L20.5 17.5 Z" stroke="#818CF8" stroke-width="1.1" fill="#818CF8" fill-opacity="0.18"/>
+        <rect width="46" height="40" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+        <path d="M23 11 L25.5 17.5 L32 20 L25.5 22.5 L23 29 L20.5 22.5 L14 20 L20.5 17.5 Z" stroke="#FAFAFA" stroke-width="1.1" fill="#FFFFFF" fill-opacity="0.10"/>
       </g>
     </g>
   </defs>
 
   <style>
-    .marquee-rtl { animation: scrollRTL 24s linear infinite; }
-    .marquee-ltr { animation: scrollLTR 24s linear infinite; }
-    .pulse-q { animation: pulseQ 1.5s ease-in-out infinite; }
+    .marquee-rtl { animation: scrollRTL 26s linear infinite; }
+    .marquee-ltr { animation: scrollLTR 26s linear infinite; }
     @keyframes scrollRTL { 0% { transform: translateX(0px); } 100% { transform: translateX(-464px); } }
     @keyframes scrollLTR { 0% { transform: translateX(-464px); } 100% { transform: translateX(0px); } }
-    @keyframes pulseQ { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
   </style>
 
   <!-- ================= ATOUTS ================= -->
   <g>
-    <rect x="4" y="4" width="420" height="206" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
-    <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#818CF8" letter-spacing="1.2">
+    <rect x="4" y="4" width="420" height="206" rx="14" fill="#09090B" stroke="#27272A" stroke-width="1.2"/>
+    <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#A1A1AA" letter-spacing="1.2">
       ATOUTS
     </text>
-    <circle cx="398" cy="30" r="3" fill="#34D399" class="pulse-q"/>
 
-    <rect x="28" y="52" width="180" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="118" y="72" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">Détermination</text>
+    <rect x="28" y="52" width="180" height="32" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <text x="118" y="72" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#FAFAFA">Détermination</text>
 
-    <rect x="218" y="52" width="184" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="310" y="72" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">Curiosité</text>
+    <rect x="218" y="52" width="184" height="32" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <text x="310" y="72" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#FAFAFA">Curiosité</text>
 
-    <rect x="28" y="92" width="374" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="215" y="112" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">Perfectionniste</text>
+    <rect x="28" y="92" width="374" height="32" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <text x="215" y="112" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#FAFAFA">Perfectionniste</text>
 
-    <rect x="28" y="136" width="374" height="54" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <rect x="28" y="136" width="3.5" height="54" rx="1.75" fill="#38BDF8"/>
-    <text x="44" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#FFFFFF">
+    <rect x="28" y="136" width="374" height="54" rx="10" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="28" y="136" width="3.5" height="54" rx="1.75" fill="#FAFAFA"/>
+    <text x="44" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#FAFAFA">
       "Code propre, design carré : zéro compromis."
     </text>
   </g>
 
   <!-- ================= STACK & OUTILS ================= -->
   <g>
-    <rect x="436" y="4" width="420" height="206" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
-    <text x="458" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.2">
+    <rect x="436" y="4" width="420" height="206" rx="14" fill="#09090B" stroke="#27272A" stroke-width="1.2"/>
+    <text x="458" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#A1A1AA" letter-spacing="1.2">
       STACK &amp; OUTILS
     </text>
-    <text x="832" y="34" text-anchor="end" font-family="'Consolas', monospace" font-size="10.5" fill="#64748B">
+    <text x="832" y="34" text-anchor="end" font-family="'Consolas', monospace" font-size="10.5" fill="#71717A">
       STACK ← · OUTILS →
     </text>
 

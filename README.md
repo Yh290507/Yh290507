@@ -1,6 +1,6 @@
 <div align="center">
 
-  <!-- HERO ID CARD + IDE TERMINAL -->
+  <!-- HERO ID CARD + LOGO YH + IDE TERMINAL -->
   <img src="./assets/hero-id.svg" alt="Yh290507" width="100%" />
 
   <!-- PROFIL + VISION FUTURE / LOCALISATION / EN CE MOMENT -->
@@ -25,29 +25,10 @@
     </a>
   </p>
 
-  <!-- STATISTIQUES & LANGAGES (En cartes) -->
-  <img src="./assets/profile-sign.svg" alt="Statistiques Yh290507" width="100%" />
+  <!-- STATISTIQUES & LANGAGES (Carte monochrome noir unifiée) -->
+  <img src="./assets/stats-card.svg" alt="Statistiques et Langages Yh290507" width="100%" />
 
-  <p>
-    <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yh290507&theme=tokyonight"
-      alt="GitHub Profile Summary Yh290507"
-      height="165"
-    />
-    <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Yh290507&theme=tokyonight"
-      alt="Langages Yh290507"
-      height="165"
-    />
-  </p>
-
-  <p>
-    <img
-      src="https://streak-stats.demolab.com/?user=Yh290507&background=0d1117&border=30363d&stroke=21262d&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideNums=ffffff&currStreakNum=ffffff&sideLabels=94a3b8&dates=64748b&border_radius=14"
-      alt="GitHub Streak Yh290507"
-      height="160"
-    />
-  </p>
+  <br/>
 
   <!-- RESTONS EN CONTACT -->
   <p>
@@ -55,15 +36,15 @@
   </p>
   <p>
     <a href="https://github.com/Yh290507">
-      <img src="https://img.shields.io/badge/GITHUB_%E2%86%97-0D1117?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" height="24" />
+      <img src="https://img.shields.io/badge/GITHUB_%E2%86%97-09090B?style=flat-square&logo=github&logoColor=FAFAFA" alt="GitHub" height="24" />
     </a>
     &nbsp;
     <a href="https://github.com/Yh290507/portfolio">
-      <img src="https://img.shields.io/badge/PORTFOLIO_%E2%86%97-161B22?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Portfolio" height="24" />
+      <img src="https://img.shields.io/badge/PORTFOLIO_%E2%86%97-111114?style=flat-square&logo=vercel&logoColor=FAFAFA" alt="Portfolio" height="24" />
     </a>
     &nbsp;
     <a href="mailto:yogne.sihouli@iit.ci">
-      <img src="https://img.shields.io/badge/EMAIL_%E2%86%97-0D1117?style=flat-square&logo=gmail&logoColor=818CF8" alt="Email" height="24" />
+      <img src="https://img.shields.io/badge/EMAIL_%E2%86%97-09090B?style=flat-square&logo=gmail&logoColor=FAFAFA" alt="Email" height="24" />
     </a>
   </p>
 
