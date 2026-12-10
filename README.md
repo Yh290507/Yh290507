@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- HERO ID CARD + LOGO YH + IDE TERMINAL -->
-  <img src="./assets/hero-id.svg?v=2" alt="Yh290507" width="100%" />
+  <!-- HERO ID CARD + LOGO YH DARK -->
+  <img src="./assets/hero-id.svg?v=3" alt="Yh290507" width="100%" />
 
   <!-- PROFIL + VISION FUTURE / LOCALISATION (HEURE EN DIRECT VERCEL) / EN CE MOMENT -->
   <img src="https://yh290507.vercel.app/api/about" alt="Profil, Vision Future et En ce moment" width="100%" />
