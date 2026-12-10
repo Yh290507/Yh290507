@@ -86,7 +86,7 @@ export default async function handler(req, res) {
           fetch("https://api.spotify.com/v1/me/player/currently-playing", {
             headers: { Authorization: `Bearer ${accessToken}` },
           }),
-          fetch("https://api.spotify.com/v1/me/player/recently-played?limit=4", {
+          fetch("https://api.spotify.com/v1/me/player/recently-played?limit=15", {
             headers: { Authorization: `Bearer ${accessToken}` },
           }),
         ]);
@@ -124,7 +124,19 @@ export default async function handler(req, res) {
           title = truncate(mainTrack.name, 26);
           artists = truncate((mainTrack.artists || []).map((a) => a.name).join(", "), 32);
 
-          const histSlice = historySource.slice(0, 2);
+          // Deduplicate history: exclude mainTrack and any repeated tracks
+          const seen = new Set([mainTrack.id || mainTrack.name]);
+          const histSlice = [];
+          for (const it of historySource) {
+            const tr = it?.track;
+            if (!tr) continue;
+            const key = tr.id || tr.name;
+            if (seen.has(key)) continue;
+            seen.add(key);
+            histSlice.push(it);
+            if (histSlice.length === 2) break;
+          }
+
           const [mCover, ...hCovers] = await Promise.all([
             fetchCoverB64(mainTrack.album?.images),
             ...histSlice.map((it) => fetchCoverB64(it.track?.album?.images)),
