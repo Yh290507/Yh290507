@@ -7,7 +7,7 @@
   <img src="https://yh290507.vercel.app/api/about" alt="Profil, Vision Future et En ce moment" width="100%" />
 
   <!-- PROJETS CHOISIS (Chaque ligne est directement cliquable vers son repo) -->
-  <img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/proj-header.svg?v=6" alt="Projets Choisis" width="100%" /><a href="https://github.com/Yh290507/yh_biblioIIT"><img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/proj-1.svg?v=6" alt="yh_biblioIIT" width="100%" /></a><a href="https://github.com/Yh290507/Analyse_comparative_Yh"><img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/proj-2.svg?v=6" alt="Analyse_comparative_Yh" width="100%" /></a><a href="https://github.com/Yh290507/YH_amazon_scraper"><img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/proj-3.svg?v=6" alt="YH_amazon_scraper" width="100%" /></a>
+  <img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/proj-header.svg?v=7" alt="Projets Choisis" width="100%" /><a href="https://github.com/Yh290507/yh_biblioIIT"><img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/proj-1.svg?v=7" alt="yh_biblioIIT" width="100%" /></a><a href="https://github.com/Yh290507/Analyse_comparative_Yh"><img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/proj-2.svg?v=7" alt="Analyse_comparative_Yh" width="100%" /></a><a href="https://github.com/Yh290507/YH_amazon_scraper"><img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/proj-3.svg?v=7" alt="YH_amazon_scraper" width="100%" /></a>
 
   <!-- ATOUTS + STACK & OUTILS -->
   <img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/bento-qualites-stack.svg?v=6" alt="Atouts, Stack et Outils" width="100%" />
@@ -33,13 +33,13 @@
   <!-- FOOTER SUR MESURE (Cartes-boutons cliquables) -->
   <p>
     <a href="https://github.com/Yh290507">
-      <img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/footer-github.svg?v=6" alt="GitHub" width="32%" />
+      <img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/footer-github.svg?v=7" alt="GitHub" width="32%" />
     </a>
     <a href="https://github.com/Yh290507/portfolio">
-      <img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/footer-portfolio.svg?v=6" alt="Portfolio" width="32%" />
+      <img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/footer-portfolio.svg?v=7" alt="Portfolio" width="32%" />
     </a>
     <a href="mailto:yogne.sihouli@iit.ci">
-      <img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/footer-email.svg?v=6" alt="Email" width="32%" />
+      <img src="https://raw.githubusercontent.com/Yh290507/Yh290507/main/assets/footer-email.svg?v=7" alt="Email" width="32%" />
     </a>
   </p>
 

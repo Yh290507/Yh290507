@@ -7,6 +7,5 @@
   </defs>
   <rect x="1" y="1" width="274" height="46" rx="12" fill="url(#btnP)" stroke="#27272A" stroke-width="1.2"/>
   <line x1="14" y1="1.8" x2="262" y2="1.8" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
-  <text x="20" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#FAFAFA">Portfolio</text>
-  <text x="256" y="29" text-anchor="end" font-family="-apple-system, sans-serif" font-size="13.5" fill="#A1A1AA">↗</text>
+  <text x="138" y="29" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" fill="#FAFAFA">Portfolio</text>
 </svg>
