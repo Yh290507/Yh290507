@@ -3,8 +3,8 @@
   <!-- HERO ID CARD + LOGO YH + IDE TERMINAL -->
   <img src="./assets/hero-id.svg?v=2" alt="Yh290507" width="100%" />
 
-  <!-- PROFIL + VISION FUTURE / LOCALISATION / EN CE MOMENT -->
-  <img src="./assets/bento-about-vision.svg?v=2" alt="Profil, Vision Future et En ce moment" width="100%" />
+  <!-- PROFIL + VISION FUTURE / LOCALISATION (HEURE EN DIRECT VERCEL) / EN CE MOMENT -->
+  <img src="https://yh290507.vercel.app/api/about" alt="Profil, Vision Future et En ce moment" width="100%" />
 
   <!-- PROJETS CHOISIS (Chaque ligne est directement cliquable vers son repo) -->
   <img src="./assets/proj-header.svg?v=2" alt="Projets Choisis" width="100%" /><a href="https://github.com/Yh290507/yh_biblioIIT"><img src="./assets/proj-1.svg?v=2" alt="yh_biblioIIT" width="100%" /></a><a href="https://github.com/Yh290507/Analyse_comparative_Yh"><img src="./assets/proj-2.svg?v=2" alt="Analyse_comparative_Yh" width="100%" /></a><a href="https://github.com/Yh290507/YH_amazon_scraper"><img src="./assets/proj-3.svg?v=2" alt="YH_amazon_scraper" width="100%" /></a>
