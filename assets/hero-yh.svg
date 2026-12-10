@@ -11,34 +11,47 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="heroClip"><rect x="2" y="2" width="856" height="236" rx="16"/></clipPath>
+    <clipPath id="gridClip"><rect x="2" y="138" width="856" height="100"/></clipPath>
   </defs>
 
   <style>
-    .yh-float {
-      animation: float3d 4s ease-in-out infinite;
+    .grid-flow {
+      animation: gridMove 1.4s linear infinite;
     }
-    @keyframes float3d {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
+    .yh-tilt {
+      transform-origin: 715px 115px;
+      animation: yhTilt 5s ease-in-out infinite;
+    }
+    @keyframes gridMove {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(20px); }
+    }
+    @keyframes yhTilt {
+      0%, 100% { transform: translateY(0px) skewX(-2deg); }
+      50% { transform: translateY(-6px) skewX(2deg); }
     }
   </style>
 
   <g clip-path="url(#heroClip)">
     <rect x="2" y="2" width="856" height="236" rx="16" fill="url(#elevatedHero)"/>
 
-    <!-- Subtle 3D Perspective Grid at bottom -->
-    <g opacity="0.28">
-      <line x1="2" y1="168" x2="858" y2="168" stroke="#3F3F46" stroke-width="0.8"/>
-      <line x1="2" y1="194" x2="858" y2="194" stroke="#3F3F46" stroke-width="0.8"/>
-      <line x1="2" y1="222" x2="858" y2="222" stroke="#3F3F46" stroke-width="0.8"/>
-      <line x1="430" y1="130" x2="80" y2="238" stroke="#3F3F46" stroke-width="0.8"/>
-      <line x1="430" y1="130" x2="255" y2="238" stroke="#3F3F46" stroke-width="0.8"/>
-      <line x1="430" y1="130" x2="430" y2="238" stroke="#3F3F46" stroke-width="0.8"/>
-      <line x1="430" y1="130" x2="605" y2="238" stroke="#3F3F46" stroke-width="0.8"/>
-      <line x1="430" y1="130" x2="780" y2="238" stroke="#3F3F46" stroke-width="0.8"/>
+    <!-- Continuous Forward-Moving 3D Perspective Grid -->
+    <g clip-path="url(#gridClip)" opacity="0.34">
+      <g class="grid-flow">
+        <line x1="2" y1="138" x2="858" y2="138" stroke="#3F3F46" stroke-width="0.9"/>
+        <line x1="2" y1="158" x2="858" y2="158" stroke="#3F3F46" stroke-width="0.9"/>
+        <line x1="2" y1="178" x2="858" y2="178" stroke="#3F3F46" stroke-width="0.9"/>
+        <line x1="2" y1="198" x2="858" y2="198" stroke="#3F3F46" stroke-width="0.9"/>
+        <line x1="2" y1="218" x2="858" y2="218" stroke="#3F3F46" stroke-width="0.9"/>
+        <line x1="2" y1="238" x2="858" y2="238" stroke="#3F3F46" stroke-width="0.9"/>
+      </g>
+      <line x1="430" y1="120" x2="60" y2="238" stroke="#3F3F46" stroke-width="0.9"/>
+      <line x1="430" y1="120" x2="245" y2="238" stroke="#3F3F46" stroke-width="0.9"/>
+      <line x1="430" y1="120" x2="430" y2="238" stroke="#3F3F46" stroke-width="0.9"/>
+      <line x1="430" y1="120" x2="615" y2="238" stroke="#3F3F46" stroke-width="0.9"/>
+      <line x1="430" y1="120" x2="800" y2="238" stroke="#3F3F46" stroke-width="0.9"/>
     </g>
 
-    <!-- Specular Top Hairline -->
     <line x1="20" y1="2.8" x2="840" y2="2.8" stroke="url(#specTop)" stroke-width="1.2"/>
 
     <!-- Name & Handle -->
@@ -46,7 +59,7 @@
       Sihouli Jean Horeb <tspan fill="#71717A" font-weight="400">@Yh290507</tspan>
     </text>
 
-    <!-- Main Monochrome Title -->
+    <!-- Main Title -->
     <text x="38" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="800" fill="#FAFAFA" letter-spacing="-0.6">
       Développeur Full-Stack
     </text>
@@ -65,14 +78,12 @@
       L2 Génie Logiciel · IIT Grand-Bassam, Côte d'Ivoire
     </text>
 
-    <!-- Right: 3D Extruded Multilayer YH Logo with gentle levitation -->
-    <g transform="translate(595, 34)">
-      <g class="yh-float">
-        <text x="128" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="122" font-weight="900" fill="#111115" letter-spacing="-6">YH</text>
-        <text x="124" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="122" font-weight="900" fill="#1A1A20" letter-spacing="-6">YH</text>
-        <text x="120" y="114" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="122" font-weight="900" fill="#27272F" letter-spacing="-6">YH</text>
-        <text x="116" y="110" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="122" font-weight="900" fill="#0B0B0E" stroke="#71717A" stroke-width="1.6" letter-spacing="-6">YH</text>
-      </g>
+    <!-- Right: 3D Extruded YH Monogram with smooth tilt -->
+    <g class="yh-tilt">
+      <text x="726" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="122" font-weight="900" fill="#141419" letter-spacing="-6">YH</text>
+      <text x="722" y="152" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="122" font-weight="900" fill="#1F1F27" letter-spacing="-6">YH</text>
+      <text x="718" y="148" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="122" font-weight="900" fill="#2B2B35" letter-spacing="-6">YH</text>
+      <text x="714" y="144" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="122" font-weight="900" fill="#101014" stroke="#A1A1AA" stroke-width="1.6" letter-spacing="-6">YH</text>
     </g>
   </g>
 
