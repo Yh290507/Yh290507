@@ -1,6 +1,15 @@
 <svg width="860" height="44" viewBox="0 0 860 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M4 18 C4 10.268 10.268 4 18 4 H842 C849.732 4 856 10.268 856 18 V44 H4 V18 Z" fill="#09090B"/>
+  <defs>
+    <linearGradient id="specTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M4 18 C4 10.268 10.268 4 18 4 H842 C849.732 4 856 10.268 856 18 V44 H4 V18 Z" fill="#121216"/>
   <path d="M4.6 44 V18 C4.6 10.6 10.6 4.6 18 4.6 H842 C849.4 4.6 855.4 10.6 855.4 18 V44" stroke="#27272A" stroke-width="1.2"/>
+  <line x1="20" y1="4.8" x2="840" y2="4.8" stroke="url(#specTop)" stroke-width="1"/>
   <text x="28" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#A1A1AA" letter-spacing="1.2">
     PROJETS CHOISIS
   </text>

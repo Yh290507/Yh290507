@@ -12,9 +12,23 @@ export default function handler(req, res) {
   }).format(new Date());
 
   const svg = `<svg width="860" height="420" viewBox="0 0 860 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="elevatedCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121216"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="specTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
   <!-- ================= PROFIL & PARCOURS ================= -->
   <g>
-    <rect x="4" y="4" width="506" height="412" rx="14" fill="#09090B" stroke="#27272A" stroke-width="1.2"/>
+    <rect x="4" y="4" width="506" height="412" rx="14" fill="url(#elevatedCard)" stroke="#27272A" stroke-width="1.2"/>
+    <line x1="20" y1="4.8" x2="494" y2="4.8" stroke="url(#specTop)" stroke-width="1"/>
 
     <text x="30" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#A1A1AA" letter-spacing="1.2">
       PROFIL &amp; PARCOURS
@@ -40,7 +54,7 @@ export default function handler(req, res) {
     <line x1="30" y1="220" x2="482" y2="220" stroke="#27272A" stroke-width="1"/>
 
     <!-- VISION FUTURE -->
-    <rect x="30" y="242" width="452" height="150" rx="12" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="30" y="242" width="452" height="150" rx="12" fill="#141418" stroke="#27272A" stroke-width="1"/>
     <rect x="30" y="242" width="3.5" height="150" rx="1.75" fill="#FAFAFA"/>
 
     <text x="50" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#FAFAFA" letter-spacing="1.2">
@@ -60,7 +74,8 @@ export default function handler(req, res) {
 
   <!-- ================= LOCALISATION & HEURE LIVE ================= -->
   <g>
-    <rect x="522" y="4" width="334" height="176" rx="14" fill="#09090B" stroke="#27272A" stroke-width="1.2"/>
+    <rect x="522" y="4" width="334" height="176" rx="14" fill="url(#elevatedCard)" stroke="#27272A" stroke-width="1.2"/>
+    <line x1="538" y1="4.8" x2="840" y2="4.8" stroke="url(#specTop)" stroke-width="1"/>
 
     <text x="546" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#A1A1AA" letter-spacing="1.2">
       LOCALISATION
@@ -73,7 +88,7 @@ export default function handler(req, res) {
       ${nowTime} GMT · Côte d'Ivoire
     </text>
 
-    <rect x="546" y="134" width="276" height="28" rx="8" fill="#111114" stroke="#27272A" stroke-width="1"/>
+    <rect x="546" y="134" width="276" height="28" rx="8" fill="#141418" stroke="#27272A" stroke-width="1"/>
     <text x="684" y="152" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#E4E4E7">
       Stage · Alternance · Freelance
     </text>
@@ -81,7 +96,8 @@ export default function handler(req, res) {
 
   <!-- ================= EN CE MOMENT ================= -->
   <g>
-    <rect x="522" y="192" width="334" height="224" rx="14" fill="#09090B" stroke="#27272A" stroke-width="1.2"/>
+    <rect x="522" y="192" width="334" height="224" rx="14" fill="url(#elevatedCard)" stroke="#27272A" stroke-width="1.2"/>
+    <line x1="538" y1="192.8" x2="840" y2="192.8" stroke="url(#specTop)" stroke-width="1"/>
 
     <text x="546" y="224" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#A1A1AA" letter-spacing="1.2">
       EN CE MOMENT
